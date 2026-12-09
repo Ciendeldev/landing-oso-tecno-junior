@@ -1,0 +1,768 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Oso Tecno | Celulares y notebooks en Ciudad del Este</title>
+  <meta name="description" content="Comprá celulares, notebooks, tablets y accesorios con garantía oficial en Oso Tecno, Avda. Herminio Giménez 135, Ciudad del Este. Envíos a todo Paraguay. WhatsApp +595 973 111 333.">
+  <meta name="keywords" content="celulares Ciudad del Este, notebooks Paraguay, comprar iPhone Paraguay, Oso Tecno, tecnología Alto Paraná">
+  <meta name="author" content="Junior">
+  <meta property="og:title" content="Oso Tecno – Tecnología al precio justo">
+  <meta property="og:description" content="Celulares, notebooks, tablets y accesorios con garantía oficial en Ciudad del Este. Retirá en el local o recibilo en tu casa en todo Paraguay.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#1D4ED8">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <!-- ==================== 1. BARRA DE NAVEGACIÓN FIJA ==================== -->
+  <header class="barra">
+    <div class="contenedor barra-fila">
+      <a href="#inicio" class="marca" aria-label="Oso Tecno, ir al inicio">
+        <img class="marca-icono" src="img/logo-oso-tecno.svg" alt="" width="44" height="44">
+        <span>
+          <span class="marca-nombre">Oso <span class="texto-azul">Tecno</span></span>
+          <span class="marca-lugar">Ciudad del Este · Paraguay</span>
+        </span>
+      </a>
+
+      <nav class="nav-principal" aria-label="Navegación principal">
+        <a href="#inicio">Inicio</a>
+        <a href="#destacados">Destacados</a>
+        <a href="#productos">Catálogo</a>
+        <a href="#servicios">Nosotros y Políticas</a>
+        <a href="#testimonios">Testimonios</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+
+      <div class="barra-acciones">
+        <button id="abrir-lista" type="button" class="btn btn-gris" aria-label="Abrir lista de consulta">
+          <svg class="icono" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/></svg>
+          <span class="solo-escritorio">Mi Lista</span>
+          <span id="lista-contador" class="contador">0</span>
+        </button>
+        <a class="btn btn-primario" href="https://wa.me/595973111333?text=Hola!%20Quiero%20consultar%20por%20un%20producto" target="_blank" rel="noopener noreferrer">
+          <svg class="icono icono-relleno" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0012.07 0C5.5 0 .16 5.34.16 11.91c0 2.1.55 4.15 1.59 5.96L0 24l6.3-1.65a11.87 11.87 0 005.77 1.47h.01c6.57 0 11.91-5.34 11.91-11.91 0-3.18-1.24-6.17-3.47-8.43zM12.08 21.8h-.01a9.87 9.87 0 01-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 01-1.51-5.26c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 012.89 7c0 5.45-4.44 9.88-9.89 9.88z"/></svg>
+          <span class="solo-tableta">WhatsApp</span>
+        </a>
+        <button id="boton-menu" type="button" class="btn-menu" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="menu-movil">
+          <svg class="icono-grande" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <nav id="menu-movil" class="menu-movil" aria-label="Menú móvil" hidden>
+      <a href="#inicio">Inicio</a>
+      <a href="#destacados">Productos Destacados</a>
+      <a href="#productos">Catálogo Completo (29)</a>
+      <a href="#servicios">Nosotros y Políticas</a>
+      <a href="#testimonios">Testimonios</a>
+      <a href="#faq">Preguntas Frecuentes</a>
+      <a href="#contacto">Contacto y Mapa</a>
+    </nav>
+  </header>
+
+  <main id="contenido">
+    <!-- ==================== 2. HERO + PROMOCIONES (#inicio) ==================== -->
+    <section id="inicio" class="hero">
+      <div class="hero-luz hero-luz-1" aria-hidden="true"></div>
+      <div class="hero-luz hero-luz-2" aria-hidden="true"></div>
+
+      <div class="contenedor hero-grid">
+        <div class="hero-texto">
+          <p class="hero-etiqueta"><span class="punto-pulso" aria-hidden="true"></span>Avda. Herminio Giménez N.° 135 · Ciudad del Este</p>
+          <h1>Tecnología al precio justo en Ciudad del Este</h1>
+          <p class="hero-bajada">Celulares, notebooks, tablets y accesorios con garantía oficial. Retirá en el local o recibilo en tu casa, en todo el Paraguay.</p>
+
+          <div class="hero-ctas">
+            <a href="#productos" class="btn btn-grande btn-primario">
+              Ver productos
+              <svg class="icono" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+            </a>
+            <a href="https://wa.me/595973111333?text=Hola!%20Quiero%20consultar%20por%20un%20producto" target="_blank" rel="noopener noreferrer" class="btn btn-grande btn-acento">
+              Consultar por WhatsApp
+            </a>
+          </div>
+
+          <dl class="hero-indicadores">
+            <div><dt class="texto-naranja">12 meses</dt><dd>Garantía real con factura</dd></div>
+            <div><dt>29 equipos</dt><dd>En stock listo para entrega</dd></div>
+            <div><dt class="texto-naranja">Todo el país</dt><dd>Delivery CDE y encomiendas</dd></div>
+          </dl>
+        </div>
+
+        <aside class="promos" aria-label="Promociones vigentes">
+          <div class="promos-cabecera">
+            <span class="pastilla pastilla-naranja">Promos Vigentes</span>
+            <div class="promos-puntos">
+              <button type="button" class="promo-punto activo" data-promo="0" aria-label="Promoción 1"></button>
+              <button type="button" class="promo-punto" data-promo="1" aria-label="Promoción 2"></button>
+              <button type="button" class="promo-punto" data-promo="2" aria-label="Promoción 3"></button>
+            </div>
+          </div>
+
+          <article class="promo activa">
+            <span class="promo-icono fondo-azul-claro" aria-hidden="true">
+              <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+            </span>
+            <div>
+              <p class="promo-tipo">Promo 1 · Estudio y Trabajo</p>
+              <h2 class="promo-titulo">Vuelta a clases: notebooks desde Gs. 2.950.000</h2>
+              <p class="promo-detalle">Acer Aspire 3 Core i3 disponible para entrega inmediata.</p>
+            </div>
+          </article>
+
+          <article class="promo promo-azul">
+            <span class="promo-icono fondo-naranja-claro" aria-hidden="true">
+              <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 16V6a1 1 0 00-1-1H4a1 1 0 00-1 1v10a1 1 0 001 1h1m8-1a1 1 0 01-1 1H9m4-1V8a1 1 0 011-1h2.586a1 1 0 01.707.293l3.414 3.414a1 1 0 01.293.707V16a1 1 0 01-1 1h-1m-6-1a1 1 0 001 1h1M5 17a2 2 0 104 0m-4 0a2 2 0 114 0m6 0a2 2 0 104 0m-4 0a2 2 0 114 0"/></svg>
+            </span>
+            <div>
+              <p class="promo-tipo texto-naranja-oscuro">Promo 2 · Delivery Local</p>
+              <h2 class="promo-titulo">Envío gratis en compras desde Gs. 500.000 dentro de Ciudad del Este</h2>
+              <p class="promo-detalle">Entrega rápida en moto directamente hasta tu domicilio.</p>
+            </div>
+          </article>
+
+          <article class="promo">
+            <span class="promo-icono fondo-azul-claro" aria-hidden="true">
+              <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+            </span>
+            <div>
+              <p class="promo-tipo">Promo 3 · Marca Propia</p>
+              <h2 class="promo-titulo">Combo accesorios: power bank + cable USB-C por Gs. 190.000</h2>
+              <p class="promo-detalle">(Comprados por separado, Gs. 205.000 · ¡Ahorrás Gs. 15.000!)</p>
+            </div>
+          </article>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ==================== 3. PRODUCTOS DESTACADOS (#destacados) ==================== -->
+    <section id="destacados" class="seccion contenedor">
+      <div class="encabezado-fila">
+        <div>
+          <span class="pastilla pastilla-azul">Selección recomendada</span>
+          <h2 class="titulo-seccion">Productos Destacados</h2>
+          <p class="bajada">Los equipos más buscados en Ciudad del Este con garantía oficial de 12 meses y factura legal.</p>
+        </div>
+        <a href="#productos" class="enlace-flecha">Ver los 29 productos del catálogo →</a>
+      </div>
+      <div id="grilla-destacados" class="grilla-productos" aria-live="polite"></div>
+    </section>
+
+    <!-- ==================== 4. CATÁLOGO POR CATEGORÍAS (#productos) ==================== -->
+    <section id="productos" class="seccion seccion-blanca">
+      <div class="contenedor">
+        <div class="encabezado-centro">
+          <span class="pastilla pastilla-naranja-claro">Catálogo Oficial · IVA Incluido</span>
+          <h2 class="titulo-seccion">Explorá nuestro catálogo completo</h2>
+          <p class="bajada">Precios finales en Guaraníes (IVA incluido). Valor en USD solo de referencia (tipo de cambio ficticio: Gs. 7.400/USD).</p>
+        </div>
+
+        <div class="controles">
+          <div class="pestanas" role="group" aria-label="Filtrar por categoría">
+            <button type="button" class="pestana activa" data-categoria="todos" aria-pressed="true">Todos (29)</button>
+            <button type="button" class="pestana" data-categoria="celulares" aria-pressed="false">Celulares (8)</button>
+            <button type="button" class="pestana" data-categoria="notebooks" aria-pressed="false">Notebooks y All-in-One (8)</button>
+            <button type="button" class="pestana" data-categoria="tablets" aria-pressed="false">Tablets (4)</button>
+            <button type="button" class="pestana" data-categoria="accesorios" aria-pressed="false">Accesorios (9)</button>
+          </div>
+          <div class="buscador">
+            <label for="buscar" class="solo-lector">Buscar productos</label>
+            <svg class="buscador-icono" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M17 11a6 6 0 11-12 0 6 6 0 0112 0z"/></svg>
+            <input id="buscar" type="search" placeholder="Buscar modelo, marca o SKU..." autocomplete="off">
+          </div>
+        </div>
+
+        <div class="resultados-fila">
+          <p id="contador-resultados" aria-live="polite">Mostrando 29 productos</p>
+          <p class="solo-tableta">Reservá por WhatsApp sin cargo por 24 horas indicando el SKU.</p>
+        </div>
+
+        <div id="grilla-catalogo" class="grilla-productos"></div>
+
+        <div id="sin-resultados" class="sin-resultados" hidden>
+          <p class="sin-resultados-titulo">No encontramos productos con ese filtro</p>
+          <p>Probá con otro término de búsqueda o seleccioná "Todos (29)".</p>
+          <button id="limpiar-filtros" type="button" class="btn btn-primario">Mostrar todos los productos</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 5. NOSOTROS, ¿POR QUÉ ELEGIRNOS? Y POLÍTICAS (#servicios) ==================== -->
+    <section id="servicios" class="seccion contenedor">
+      <div class="nosotros-grid">
+        <article class="tarjeta nosotros">
+          <span class="pastilla pastilla-azul">Sobre Nosotros · Desde 2015</span>
+          <h2 class="titulo-seccion titulo-mediano">Tu punto tecnológico de confianza en Ciudad del Este</h2>
+          <p><strong>Oso Tecno</strong> nació en 2015 como un pequeño puesto sobre la avenida Herminio Giménez y hoy es un punto de referencia tecnológico en Ciudad del Este.</p>
+          <p>Trabajamos con marcas líderes como <strong>Samsung, Apple, Xiaomi, HP, Acer y Dell</strong>, ofreciendo equipos nuevos con factura y garantía real de 12 meses. Gracias a nuestra ubicación en la zona de frontera conseguimos precios competitivos que trasladamos directamente al cliente. Atendemos de forma personalizada por WhatsApp, ayudamos a elegir el equipo según tu presupuesto y enviamos a todo el Paraguay.</p>
+          <div class="nosotros-dato">
+            <span class="nosotros-numero">10+</span>
+            <p>Años acompañando a estudiantes, profesionales y familias en Alto Paraná y todo el país.</p>
+          </div>
+        </article>
+
+        <div>
+          <p class="sobretitulo texto-naranja-oscuro">Nuestros Diferenciales</p>
+          <h2 class="titulo-seccion titulo-mediano">¿Por qué elegirnos?</h2>
+          <div class="pilares">
+            <article class="tarjeta pilar">
+              <span class="icono-caja fondo-azul-claro" aria-hidden="true"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg></span>
+              <h3>1. Precios de frontera</h3>
+              <p>Compramos directo y trasladamos el ahorro al precio final, con transparencia total en Guaraníes y USD.</p>
+            </article>
+            <article class="tarjeta pilar">
+              <span class="icono-caja fondo-naranja-claro" aria-hidden="true"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg></span>
+              <h3>2. Garantía real</h3>
+              <p>12 meses con factura en equipos nuevos (celulares, notebooks y tablets) y 6 meses en accesorios.</p>
+            </article>
+            <article class="tarjeta pilar">
+              <span class="icono-caja fondo-azul-claro" aria-hidden="true"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"/></svg></span>
+              <h3>3. Atención personalizada</h3>
+              <p>Te ayudamos a elegir por WhatsApp según tu presupuesto y necesidades de estudio, trabajo o gaming.</p>
+            </article>
+            <article class="tarjeta pilar">
+              <span class="icono-caja fondo-naranja-claro" aria-hidden="true"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg></span>
+              <h3>4. Envíos a todo el país</h3>
+              <p>Retiro sin costo en el local, delivery en moto dentro de CDE o encomienda nacional a todo Paraguay.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+
+      <div class="politicas">
+        <p class="sobretitulo texto-naranja">Transparencia y Respaldo</p>
+        <h3 class="politicas-titulo">Servicios y Políticas Comerciales</h3>
+        <div class="politicas-grid">
+          <article class="politica">
+            <h4>Garantía</h4>
+            <p><strong>12 meses</strong> en celulares, notebooks y tablets; <strong>6 meses</strong> en accesorios. Todos los equipos se entregan con factura legal.</p>
+          </article>
+          <article class="politica">
+            <h4>Medios de pago</h4>
+            <p>Efectivo en guaraníes o dólares, tarjetas de débito y crédito (<strong>Visa / Mastercard</strong>) hasta <strong>12 cuotas</strong>, y transferencia bancaria.</p>
+          </article>
+          <article class="politica">
+            <h4>Envíos</h4>
+            <ul>
+              <li>Retiro sin costo en el local (Avda. Herminio Giménez 135).</li>
+              <li>Delivery en moto en CDE: gratis desde Gs. 500.000.</li>
+              <li>Encomiendas a todo Paraguay a cargo del cliente.</li>
+            </ul>
+          </article>
+          <article class="politica">
+            <h4>Cambios y devoluciones</h4>
+            <p>Hasta <strong>7 días</strong> presentando la factura, con el producto sin uso y en su caja original intacta.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 6. TESTIMONIOS (#testimonios) ==================== -->
+    <section id="testimonios" class="seccion seccion-blanca">
+      <div class="contenedor">
+        <div class="encabezado-centro">
+          <span class="pastilla pastilla-azul">Experiencias de clientes</span>
+          <h2 class="titulo-seccion">Lo que dicen nuestros clientes</h2>
+          <p class="bajada">Compradores de Ciudad del Este y todo Alto Paraná confían en nuestra atención y respaldo.</p>
+        </div>
+
+        <div class="testimonios-grid">
+          <figure class="testimonio">
+            <div class="testimonio-puntaje"><span class="estrellas" aria-label="Calificación 5 de 5">★★★★★</span><span class="pastilla pastilla-naranja-claro">5/5</span></div>
+            <blockquote>"Compré el Redmi Note 15 y llegó al día siguiente a Hernandarias. Excelente precio."</blockquote>
+            <figcaption><span class="avatar" aria-hidden="true">MR</span><span><strong>Marcos R.</strong><span>Ciudad del Este</span></span></figcaption>
+          </figure>
+          <figure class="testimonio">
+            <div class="testimonio-puntaje"><span class="estrellas" aria-label="Calificación 5 de 5">★★★★★</span><span class="pastilla pastilla-naranja-claro">5/5</span></div>
+            <blockquote>"Me ayudaron a elegir la notebook para la facultad por WhatsApp. Muy buena atención."</blockquote>
+            <figcaption><span class="avatar" aria-hidden="true">CD</span><span><strong>Camila D.</strong><span>Presidente Franco</span></span></figcaption>
+          </figure>
+          <figure class="testimonio">
+            <div class="testimonio-puntaje"><span class="estrellas" aria-label="Calificación 4 de 5">★★★★<span class="estrella-vacia">★</span></span><span class="pastilla pastilla-naranja-claro">4/5</span></div>
+            <blockquote>"Garantía de verdad: me cambiaron el cargador sin hacer problema."</blockquote>
+            <figcaption><span class="avatar" aria-hidden="true">LA</span><span><strong>Luis A.</strong><span>Los Cedrales</span></span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 7. PREGUNTAS FRECUENTES (#faq) ==================== -->
+    <section id="faq" class="seccion contenedor contenedor-angosto">
+      <div class="encabezado-centro">
+        <span class="pastilla pastilla-naranja-claro">Resolvé tus dudas</span>
+        <h2 class="titulo-seccion">Preguntas Frecuentes (FAQ)</h2>
+      </div>
+
+      <div class="faq">
+        <details open>
+          <summary>1. ¿Hacen envíos a otras ciudades?</summary>
+          <p>Sí, enviamos a todo el Paraguay por encomienda. Dentro de Ciudad del Este el delivery es gratis desde Gs. 500.000.</p>
+        </details>
+        <details>
+          <summary>2. ¿Los precios incluyen IVA?</summary>
+          <p>Sí, todos los precios publicados son finales e incluyen factura.</p>
+        </details>
+        <details>
+          <summary>3. ¿Puedo pagar en dólares?</summary>
+          <p>Sí, se acepta efectivo en USD al cambio del día.</p>
+        </details>
+        <details>
+          <summary>4. ¿Qué garantía tienen los equipos?</summary>
+          <p>12 meses en celulares, notebooks y tablets; 6 meses en accesorios, siempre con factura.</p>
+        </details>
+        <details>
+          <summary>5. ¿Cómo reservo un producto?</summary>
+          <p>Escribinos por WhatsApp con tu nombre y el SKU del producto; lo reservamos 24 horas sin cargo.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- ==================== 8. CONTACTO, FORMULARIO Y MAPA (#contacto) ==================== -->
+    <section id="contacto" class="seccion seccion-blanca">
+      <div class="contenedor contacto-grid">
+        <div class="contacto-info">
+          <span class="pastilla pastilla-azul">Visitanos o Escribinos</span>
+          <h2 class="titulo-seccion titulo-mediano">Contacto y Ubicación</h2>
+          <p class="bajada">Estamos en el corazón comercial de Ciudad del Este listos para asesorarte.</p>
+
+          <address class="datos-contacto">
+            <p><strong>Dirección</strong>Avda. Herminio Giménez N.° 135, Ciudad del Este, Alto Paraná, CP 100163</p>
+            <p><strong>Teléfono y WhatsApp</strong><a href="https://wa.me/595973111333?text=Hola!%20Quiero%20consultar%20por%20un%20producto" target="_blank" rel="noopener noreferrer">+595 973 111 333</a></p>
+            <p><strong>Correo electrónico</strong><a href="mailto:osotecno_135@gmail.com">osotecno_135@gmail.com</a></p>
+            <p><strong>Horario de atención</strong>Lunes a viernes: 08:00–18:30<br>Sábados: 08:00–13:00 · Domingos: cerrado</p>
+          </address>
+
+          <form id="formulario-contacto" class="formulario" novalidate>
+            <h3>Envianos tu consulta</h3>
+            <div class="campo">
+              <label for="nombre">Nombre</label>
+              <input id="nombre" name="nombre" type="text" autocomplete="name" required minlength="2" maxlength="80">
+              <p class="error" id="error-nombre" aria-live="polite"></p>
+            </div>
+            <div class="campo">
+              <label for="correo">Correo electrónico</label>
+              <input id="correo" name="correo" type="email" autocomplete="email" required maxlength="120">
+              <p class="error" id="error-correo" aria-live="polite"></p>
+            </div>
+            <div class="campo">
+              <label for="mensaje">Mensaje</label>
+              <textarea id="mensaje" name="mensaje" rows="4" required minlength="10" maxlength="1000"></textarea>
+              <p class="error" id="error-mensaje" aria-live="polite"></p>
+            </div>
+            <button type="submit" class="btn btn-primario btn-ancho">Enviar consulta</button>
+            <p id="estado-formulario" class="estado-formulario" role="status" hidden></p>
+          </form>
+        </div>
+
+        <div class="mapa">
+          <iframe title="Ubicación de Oso Tecno en Ciudad del Este" src="https://www.openstreetmap.org/export/embed.html?bbox=-54.6267%2C-25.5233%2C-54.6067%2C-25.5093&amp;layer=mapnik&amp;marker=-25.5163%2C-54.6167" loading="lazy"></iframe>
+          <div class="mapa-pie">
+            <span>Avda. Herminio Giménez N.° 135, Ciudad del Este (-25.5163, -54.6167)</span>
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=-25.5163,-54.6167" target="_blank" rel="noopener noreferrer">Abrir en Google Maps ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== 9. PIE DE PÁGINA ==================== -->
+  <footer class="pie">
+    <div class="contenedor">
+      <div class="pie-grid">
+        <div>
+          <p class="pie-marca"><img src="img/logo-oso-tecno.svg" alt="" width="36" height="36"> Oso <span class="texto-naranja">Tecno</span></p>
+          <p>"Tecnología al precio justo, en el corazón de Ciudad del Este"</p>
+          <p class="pie-legal">Razón social: <strong>Oso Tecno S.R.L.</strong> · RUC: <strong>80012345-6</strong></p>
+        </div>
+        <div>
+          <h3>Secciones</h3>
+          <ul>
+            <li><a href="#inicio">Inicio y Promociones</a></li>
+            <li><a href="#destacados">Productos Destacados</a></li>
+            <li><a href="#productos">Catálogo por Categorías</a></li>
+            <li><a href="#servicios">Garantía, Pagos y Envíos</a></li>
+            <li><a href="#faq">Preguntas Frecuentes</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Redes Sociales y Contacto</h3>
+          <ul>
+            <li><a href="https://facebook.com/osotecno" target="_blank" rel="noopener noreferrer">Facebook: @osotecno</a></li>
+            <li><a href="https://instagram.com/osotecno" target="_blank" rel="noopener noreferrer">Instagram: @osotecno</a></li>
+            <li><a href="https://tiktok.com/@osotecno" target="_blank" rel="noopener noreferrer">TikTok: @osotecno</a></li>
+            <li><a href="https://wa.me/595973111333" target="_blank" rel="noopener noreferrer">WhatsApp: +595 973 111 333</a></li>
+            <li><a href="mailto:osotecno_135@gmail.com">Email: osotecno_135@gmail.com</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="pie-final">
+        <p>© 2026 Oso Tecno. Todos los derechos reservados.</p>
+        <p>Datos ficticios preparados con fines exclusivamente didácticos (RUC, precios, redes y testimonios).</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== BOTONES FLOTANTES ==================== -->
+  <a class="whatsapp-flotante" href="https://wa.me/595973111333?text=Hola!%20Quiero%20consultar%20por%20un%20producto" target="_blank" rel="noopener noreferrer" aria-label="Consultar por WhatsApp">
+    <svg class="icono icono-relleno" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0012.07 0C5.5 0 .16 5.34.16 11.91c0 2.1.55 4.15 1.59 5.96L0 24l6.3-1.65a11.87 11.87 0 005.77 1.47h.01c6.57 0 11.91-5.34 11.91-11.91 0-3.18-1.24-6.17-3.47-8.43z"/></svg>
+    <span class="solo-tableta">¿Consultas? Escribinos</span>
+  </a>
+  <button id="volver-arriba" class="volver-arriba" type="button" aria-label="Volver al inicio de la página" hidden>↑</button>
+
+  <!-- ==================== PANEL LATERAL: LISTA DE CONSULTA ==================== -->
+  <div id="panel-lista" class="panel" role="dialog" aria-modal="true" aria-labelledby="panel-titulo" hidden>
+    <div class="panel-fondo" data-cerrar-panel></div>
+    <div class="panel-cuerpo">
+      <div class="panel-cabecera">
+        <div>
+          <h2 id="panel-titulo">Mi Lista de Consulta</h2>
+          <p>Armá tu selección y enviala junta por WhatsApp</p>
+        </div>
+        <button type="button" class="btn-cerrar" data-cerrar-panel aria-label="Cerrar panel">✕</button>
+      </div>
+      <div id="lista-items" class="panel-items"></div>
+      <div class="panel-pie">
+        <p class="panel-total"><span>Total estimado (IVA inc.):</span><strong id="lista-total-pyg">Gs. 0</strong></p>
+        <p class="panel-total panel-total-chico"><span>Referencia USD (Gs. 7.400):</span><span id="lista-total-usd">USD 0</span></p>
+        <a id="lista-whatsapp" class="btn btn-primario btn-ancho" href="https://wa.me/595973111333?text=Hola!%20Quiero%20consultar%20por%20un%20producto" target="_blank" rel="noopener noreferrer">Enviar consulta por WhatsApp</a>
+        <button id="vaciar-lista" type="button" class="btn-texto">Vaciar lista</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="aviso" class="aviso" role="status" hidden></div>
+
+  <!-- Copia de respaldo del catálogo: se usa si el navegador bloquea la lectura de datos/productos.json
+       (por ejemplo, al abrir index.html con doble clic, sin servidor). -->
+  <script type="application/json" id="catalogo-respaldo">
+[
+  {
+    "sku": "PEP-CEL-001",
+    "categoria": "celulares",
+    "marca": "Samsung",
+    "modelo": "Samsung Galaxy S26 Ultra 5G",
+    "descripcion": "12 GB RAM / 512 GB / pantalla 6.9 pulgadas / 200 MP",
+    "precio_pyg": 9990000,
+    "precio_usd_ref": 1350,
+    "stock": 4,
+    "destacado": true
+  },
+  {
+    "sku": "PEP-CEL-002",
+    "categoria": "celulares",
+    "marca": "Samsung",
+    "modelo": "Samsung Galaxy S26 5G",
+    "descripcion": "8 GB RAM / 256 GB / pantalla 6.2 pulgadas",
+    "precio_pyg": 6850000,
+    "precio_usd_ref": 925,
+    "stock": 6,
+    "destacado": true
+  },
+  {
+    "sku": "PEP-CEL-003",
+    "categoria": "celulares",
+    "marca": "Samsung",
+    "modelo": "Samsung Galaxy S25 5G",
+    "descripcion": "8 GB RAM / 256 GB / pantalla 6.2 pulgadas",
+    "precio_pyg": 5490000,
+    "precio_usd_ref": 740,
+    "stock": 7,
+    "destacado": false
+  },
+  {
+    "sku": "PEP-CEL-004",
+    "categoria": "celulares",
+    "marca": "Apple",
+    "modelo": "Apple iPhone 18 Pro Max",
+    "descripcion": "256 GB / pantalla 6.9 pulgadas",
+    "precio_pyg": 9450000,
+    "precio_usd_ref": 1275,
+    "stock": 3,
+    "destacado": true
+  },
+  {
+    "sku": "PEP-CEL-005",
+    "categoria": "celulares",
+    "marca": "Apple",
+    "modelo": "Apple iPhone 18",
+    "descripcion": "128 GB / pantalla 6.1 pulgadas",
+    "precio_pyg": 6290000,
+    "precio_usd_ref": 850,
+    "stock": 5,
+    "destacado": false
+  },
+  {
+    "sku": "PEP-CEL-006",
+    "categoria": "celulares",
+    "marca": "Xiaomi",
+    "modelo": "Xiaomi Redmi Note 15",
+    "descripcion": "8 GB RAM / 256 GB / pantalla AMOLED 6.7 pulgadas / 108 MP",
+    "precio_pyg": 1850000,
+    "precio_usd_ref": 250,
+    "stock": 15,
+    "destacado": true
+  },
+  {
+    "sku": "PEP-CEL-007",
+    "categoria": "celulares",
+    "marca": "Oukitel",
+    "modelo": "Oukitel C26 Pro",
+    "descripcion": "8 GB RAM / 128 GB / reforzado anti-golpes / batería 6.000 mAh",
+    "precio_pyg": 990000,
+    "precio_usd_ref": 135,
+    "stock": 10,
+    "destacado": false
+  },
+  {
+    "sku": "PEP-CEL-008",
+    "categoria": "celulares",
+    "marca": "Honor",
+    "modelo": "Honor X7c",
+    "descripcion": "8 GB RAM / 128 GB / pantalla 6.8 pulgadas / batería 5.200 mAh",
+    "precio_pyg": 1190000,
+    "precio_usd_ref": 160,
+    "stock": 12,
+    "destacado": false
+  },
+  {
+    "sku": "PEP-NOT-001",
+    "categoria": "notebooks",
+    "marca": "HP",
+    "modelo": "HP 15-fd0 Core i5",
+    "descripcion": "15.6 pulgadas / i5-1335U / 16 GB / SSD 512 GB",
+    "precio_pyg": 3980000,
+    "precio_usd_ref": 540,
+    "stock": 6,
+    "destacado": true
+  },
+  {
+    "sku": "PEP-NOT-002",
+    "categoria": "notebooks",
+    "marca": "HP",
+    "modelo": "HP 17-cn0 Core i5",
+    "descripcion": "17.3 pulgadas / i5-1235U / 8 GB / SSD 512 GB",
+    "precio_pyg": 4650000,
+    "precio_usd_ref": 630,
+    "stock": 4,
+    "destacado": false
+  },
+  {
+    "sku": "PEP-NOT-003",
+    "categoria": "notebooks",
+    "marca": "HP",
+    "modelo": "HP All-in-One 21.5",
+    "descripcion": "PC todo en uno 21.5 pulgadas / i3 / 8 GB / SSD 256 GB",
+    "precio_pyg": 3450000,
+    "precio_usd_ref": 465,
+    "stock": 3,
+    "destacado": false
+  },
+  {
+    "sku": "PEP-NOT-004",
+    "categoria": "notebooks",
+    "marca": "Acer",
+    "modelo": "Acer Aspire 5 Core i5",
+    "descripcion": "15.6 pulgadas / i5-1335U / 8 GB / SSD 512 GB",
+    "precio_pyg": 3780000,
+    "precio_usd_ref": 510,
+    "stock": 5,
+    "destacado": false
+  },
+  {
+    "sku": "PEP-NOT-005",
+    "categoria": "notebooks",
+    "marca": "Acer",
+    "modelo": "Acer Aspire 3 Core i3",
+    "descripcion": "15.6 pulgadas / i3-N305 / 8 GB / SSD 256 GB",
+    "precio_pyg": 2950000,
+    "precio_usd_ref": 400,
+    "stock": 8,
+    "destacado": false
+  },
+  {
+    "sku": "PEP-NOT-006",
+    "categoria": "notebooks",
+    "marca": "Acer",
+    "modelo": "Acer Nitro V 15 Gamer",
+    "descripcion": "15.6 pulgadas / i5-13420H / 16 GB / RTX 2050 / SSD 512 GB",
+    "precio_pyg": 5980000,
+    "precio_usd_ref": 810,
+    "stock": 3,
+    "destacado": true
+  },
+  {
+    "sku": "PEP-NOT-007",
+    "categoria": "notebooks",
+    "marca": "Dell",
+    "modelo": "Dell Inspiron 15 3520",
+    "descripcion": "15.6 pulgadas / i5-1235U / 8 GB / SSD 512 GB",
+    "precio_pyg": 4150000,
+    "precio_usd_ref": 560,
+    "stock": 5,
+    "destacado": false
+  },
+  {
+    "sku": "PEP-NOT-008",
+    "categoria": "notebooks",
+    "marca": "Dell",
+    "modelo": "Dell Inspiron 17 Core i7",
+    "descripcion": "17.3 pulgadas / i7-1355U / 16 GB / SSD 512 GB",
+    "precio_pyg": 5480000,
+    "precio_usd_ref": 740,
+    "stock": 2,
+    "destacado": false
+  },
+  {
+    "sku": "PEP-TAB-001",
+    "categoria": "tablets",
+    "marca": "Samsung",
+    "modelo": "Samsung Galaxy Tab A11",
+    "descripcion": "8.7 pulgadas / 4 GB / 64 GB",
+    "precio_pyg": 1290000,
+    "precio_usd_ref": 175,
+    "stock": 8,
+    "destacado": false
+  },
+  {
+    "sku": "PEP-TAB-002",
+    "categoria": "tablets",
+    "marca": "Samsung",
+    "modelo": "Samsung Galaxy Tab S10 FE",
+    "descripcion": "10.9 pulgadas / 8 GB / 128 GB / con S Pen",
+    "precio_pyg": 4290000,
+    "precio_usd_ref": 580,
+    "stock": 3,
+    "destacado": false
+  },
+  {
+    "sku": "PEP-TAB-003",
+    "categoria": "tablets",
+    "marca": "Apple",
+    "modelo": "Apple iPad 11 (A16)",
+    "descripcion": "11 pulgadas / 128 GB",
+    "precio_pyg": 3950000,
+    "precio_usd_ref": 535,
+    "stock": 4,
+    "destacado": false
+  },
+  {
+    "sku": "PEP-TAB-004",
+    "categoria": "tablets",
+    "marca": "Xiaomi",
+    "modelo": "Xiaomi Redmi Pad SE",
+    "descripcion": "11 pulgadas / 6 GB / 128 GB",
+    "precio_pyg": 1150000,
+    "precio_usd_ref": 155,
+    "stock": 9,
+    "destacado": true
+  },
+  {
+    "sku": "PEP-ACC-001",
+    "categoria": "accesorios",
+    "marca": "Oso Tecno",
+    "modelo": "Oso Tecno Cargador USB-C 25W",
+    "descripcion": "carga rápida, compatible Samsung / Xiaomi",
+    "precio_pyg": 95000,
+    "precio_usd_ref": 15,
+    "stock": 30,
+    "destacado": false
+  },
+  {
+    "sku": "PEP-ACC-002",
+    "categoria": "accesorios",
+    "marca": "Oso Tecno",
+    "modelo": "Oso Tecno Power bank 20.000 mAh",
+    "descripcion": "2 salidas USB / 1 USB-C / linterna",
+    "precio_pyg": 180000,
+    "precio_usd_ref": 25,
+    "stock": 20,
+    "destacado": false
+  },
+  {
+    "sku": "PEP-ACC-003",
+    "categoria": "accesorios",
+    "marca": "Oso Tecno",
+    "modelo": "Oso Tecno Auriculares TWS Pro",
+    "descripcion": "Bluetooth 5.3 / estuche de carga",
+    "precio_pyg": 165000,
+    "precio_usd_ref": 20,
+    "stock": 25,
+    "destacado": false
+  },
+  {
+    "sku": "PEP-ACC-004",
+    "categoria": "accesorios",
+    "marca": "Oso Tecno",
+    "modelo": "Oso Tecno Smartwatch Fit 2",
+    "descripcion": "pantalla 1.85 pulgadas / llamadas / pulsómetro",
+    "precio_pyg": 350000,
+    "precio_usd_ref": 45,
+    "stock": 12,
+    "destacado": false
+  },
+  {
+    "sku": "PEP-ACC-005",
+    "categoria": "accesorios",
+    "marca": "Oso Tecno",
+    "modelo": "Oso Tecno Mouse inalámbrico",
+    "descripcion": "2.4 GHz / USB / 3 botones",
+    "precio_pyg": 85000,
+    "precio_usd_ref": 10,
+    "stock": 40,
+    "destacado": false
+  },
+  {
+    "sku": "PEP-ACC-006",
+    "categoria": "accesorios",
+    "marca": "Oso Tecno",
+    "modelo": "Oso Tecno Mochila porta notebook",
+    "descripcion": "hasta 17 pulgadas / impermeable",
+    "precio_pyg": 160000,
+    "precio_usd_ref": 20,
+    "stock": 18,
+    "destacado": false
+  },
+  {
+    "sku": "PEP-ACC-007",
+    "categoria": "accesorios",
+    "marca": "Oso Tecno",
+    "modelo": "Oso Tecno MicroSD 128 GB",
+    "descripcion": "clase 10 / adaptador incluido",
+    "precio_pyg": 90000,
+    "precio_usd_ref": 10,
+    "stock": 35,
+    "destacado": false
+  },
+  {
+    "sku": "PEP-ACC-008",
+    "categoria": "accesorios",
+    "marca": "Oso Tecno",
+    "modelo": "Oso Tecno Cable USB-C a USB-C",
+    "descripcion": "1 metro / 60W",
+    "precio_pyg": 25000,
+    "precio_usd_ref": 5,
+    "stock": 50,
+    "destacado": false
+  },
+  {
+    "sku": "PEP-ACC-009",
+    "categoria": "accesorios",
+    "marca": "Oso Tecno",
+    "modelo": "Oso Tecno Fundas y vidrios templados",
+    "descripcion": "varios modelos, consultar disponibilidad",
+    "precio_pyg": 45000,
+    "precio_usd_ref": 5,
+    "stock": 60,
+    "destacado": false
+  }
+]
+  </script>
+  <script src="js/script.js"></script>
+</body>
+</html>
