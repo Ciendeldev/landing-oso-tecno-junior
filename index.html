@@ -1,0 +1,1781 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- Metadatos SEO especificados en el SRS -->
+  <title>Oso Tecno | Celulares y notebooks en Ciudad del Este</title>
+  <meta name="description" content="Comprá celulares, notebooks, tablets y accesorios con garantía oficial en Oso Tecno, Avda. Herminio Giménez 135, Ciudad del Este. Envíos a todo Paraguay. WhatsApp +595 973 111 333." />
+  <meta name="keywords" content="celulares Ciudad del Este, notebooks Paraguay, comprar iPhone Paraguay, Oso Tecno, tecnología Alto Paraná" />
+  <meta property="og:title" content="Oso Tecno – Tecnología al precio justo" />
+  <meta property="og:description" content="Celulares, notebooks, tablets y accesorios con garantía oficial en Ciudad del Este. Retirá en el local o recibilo en tu casa en todo Paraguay." />
+  <meta property="og:type" content="website" />
+
+  <!-- Tipografías Google Fonts: Poppins (Títulos) e Inter (Cuerpo) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brandBlue: '#1D4ED8',
+            brandBlueDark: '#1E40AF',
+            brandOrange: '#F59E0B',
+            brandOrangeDark: '#D97706',
+            brandBg: '#F8FAFC',
+            brandText: '#0F172A',
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            heading: ['Poppins', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #F8FAFC;
+      color: #0F172A;
+    }
+    h1, h2, h3, h4, .font-heading {
+      font-family: 'Poppins', sans-serif;
+    }
+    /* Compensación de scroll para barra fija */
+    section[id] {
+      scroll-margin-top: 5.5rem;
+    }
+    /* Animación suave para modales/drawer */
+    @keyframes slideInRight {
+      from { transform: translateX(100%); }
+      to { transform: translateX(0); }
+    }
+    .animate-slide-in {
+      animation: slideInRight 0.25s ease-out forwards;
+    }
+  </style>
+</head>
+<body class="bg-[#F8FAFC] text-[#0F172A] antialiased selection:bg-[#1D4ED8] selection:text-white">
+
+  <!-- ==================== 1. BARRA DE NAVEGACIÓN FIJA ==================== -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 sm:h-20">
+        <!-- Logo Oso Tecno -->
+        <a href="#inicio" class="flex items-center gap-3 group focus:outline-none">
+          <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-[#1D4ED8] text-white flex items-center justify-center shadow-md shadow-blue-600/20 group-hover:bg-[#1E40AF] transition">
+            <!-- Ícono SVG estilizado de Oso Tech -->
+            <svg class="w-6 h-6 sm:w-7 sm:h-7" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <circle cx="8" cy="8.5" r="3.5" fill="#F59E0B" />
+              <circle cx="24" cy="8.5" r="3.5" fill="#F59E0B" />
+              <path d="M6 17.5C6 11.7 10.5 7 16 7C21.5 7 26 11.7 26 17.5C26 23.3 21.5 27 16 27C10.5 27 6 23.3 6 17.5Z" fill="white" />
+              <circle cx="12.5" cy="15.5" r="1.5" fill="#0F172A" />
+              <circle cx="19.5" cy="15.5" r="1.5" fill="#0F172A" />
+              <ellipse cx="16" cy="20" rx="4.2" ry="3.2" fill="#E2E8F0" />
+              <path d="M14.5 19.2C14.5 18.6 15.2 18.2 16 18.2C16.8 18.2 17.5 18.6 17.5 19.2C17.5 19.8 16.8 20.5 16 20.5C15.2 20.5 14.5 19.8 14.5 19.2Z" fill="#1D4ED8" />
+            </svg>
+          </div>
+          <div>
+            <span class="font-heading font-extrabold text-xl sm:text-2xl tracking-tight text-[#0F172A] block leading-none">
+              Oso <span class="text-[#1D4ED8]">Tecno</span>
+            </span>
+            <span class="text-[11px] font-medium text-slate-500 hidden sm:block">Ciudad del Este · Paraguay</span>
+          </div>
+        </a>
+
+        <!-- Enlaces Desktop -->
+        <nav class="hidden lg:flex items-center gap-6 text-sm font-medium text-slate-700" aria-label="Navegación principal">
+          <a href="#inicio" class="hover:text-[#1D4ED8] transition py-2">Inicio</a>
+          <a href="#destacados" class="hover:text-[#1D4ED8] transition py-2">Destacados</a>
+          <a href="#productos" class="hover:text-[#1D4ED8] transition py-2">Catálogo</a>
+          <a href="#servicios" class="hover:text-[#1D4ED8] transition py-2">Nosotros y Políticas</a>
+          <a href="#testimonios" class="hover:text-[#1D4ED8] transition py-2">Testimonios</a>
+          <a href="#faq" class="hover:text-[#1D4ED8] transition py-2">FAQ</a>
+          <a href="#contacto" class="hover:text-[#1D4ED8] transition py-2">Contacto</a>
+        </nav>
+
+        <!-- Acciones: Lista de consulta + WhatsApp + Menú móvil -->
+        <div class="flex items-center gap-2 sm:gap-3">
+          <!-- Botón Carrito / Lista de Consulta -->
+          <button
+            id="open-cart-btn"
+            type="button"
+            class="relative inline-flex items-center gap-2 px-3 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-[#0F172A] text-sm font-semibold transition focus:outline-none focus:ring-2 focus:ring-[#1D4ED8]"
+            aria-label="Abrir lista de consulta"
+          >
+            <svg class="w-5 h-5 text-[#1D4ED8]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z" />
+            </svg>
+            <span class="hidden md:inline">Mi Lista</span>
+            <span id="cart-badge" class="inline-flex items-center justify-center min-w-[20px] h-5 px-1.5 text-xs font-bold rounded-full bg-[#F59E0B] text-white">0</span>
+          </button>
+
+          <!-- Botón WhatsApp Navbar -->
+          <a
+            href="https://wa.me/595973111333?text=Hola!%20Quiero%20consultar%20por%20un%20producto"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center gap-2 px-3.5 sm:px-4 py-2.5 rounded-xl bg-[#1D4ED8] hover:bg-[#1E40AF] text-white text-sm font-semibold shadow-sm transition"
+          >
+            <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M20.52 3.48A11.86 11.86 0 0012.07 0C5.5 0 .16 5.34.16 11.91c0 2.1.55 4.15 1.59 5.96L0 24l6.3-1.65a11.87 11.87 0 005.77 1.47h.01c6.57 0 11.91-5.34 11.91-11.91 0-3.18-1.24-6.17-3.47-8.43zM12.08 21.8h-.01a9.87 9.87 0 01-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 01-1.51-5.26c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 012.89 7c0 5.45-4.44 9.88-9.89 9.88zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35z"/>
+            </svg>
+            <span class="hidden sm:inline">WhatsApp</span>
+          </a>
+
+          <!-- Botón Menú Móvil -->
+          <button
+            id="mobile-menu-btn"
+            type="button"
+            class="lg:hidden inline-flex items-center justify-center p-2.5 rounded-xl text-slate-700 hover:bg-slate-100 focus:outline-none"
+            aria-label="Abrir menú de navegación"
+            aria-expanded="false"
+          >
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Menú Desplegable Móvil -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-slate-200 px-4 pt-2 pb-4 space-y-1 shadow-lg">
+      <a href="#inicio" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-base font-medium text-slate-700 hover:bg-blue-50 hover:text-[#1D4ED8]">Inicio</a>
+      <a href="#destacados" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-base font-medium text-slate-700 hover:bg-blue-50 hover:text-[#1D4ED8]">Productos Destacados</a>
+      <a href="#productos" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-base font-medium text-slate-700 hover:bg-blue-50 hover:text-[#1D4ED8]">Catálogo Completo (29)</a>
+      <a href="#servicios" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-base font-medium text-slate-700 hover:bg-blue-50 hover:text-[#1D4ED8]">Nosotros y Políticas</a>
+      <a href="#testimonios" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-base font-medium text-slate-700 hover:bg-blue-50 hover:text-[#1D4ED8]">Testimonios</a>
+      <a href="#faq" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-base font-medium text-slate-700 hover:bg-blue-50 hover:text-[#1D4ED8]">Preguntas Frecuentes</a>
+      <a href="#contacto" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-base font-medium text-slate-700 hover:bg-blue-50 hover:text-[#1D4ED8]">Contacto y Mapa</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==================== 2. HERO + BANNERS DE PROMOCIÓN (#inicio) ==================== -->
+    <section id="inicio" class="relative overflow-hidden bg-gradient-to-br from-[#0F172A] via-[#1E293B] to-[#1D4ED8] text-white pt-10 pb-14 sm:pt-16 sm:pb-20">
+      <!-- Decoración sutil de fondo -->
+      <div class="absolute inset-0 opacity-10 pointer-events-none">
+        <div class="absolute -top-24 -right-24 w-96 h-96 rounded-full bg-[#F59E0B] blur-3xl"></div>
+        <div class="absolute bottom-0 left-10 w-80 h-80 rounded-full bg-[#1D4ED8] blur-3xl"></div>
+      </div>
+
+      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+          <!-- Columna izquierda: Textos Hero -->
+          <div class="lg:col-span-7 space-y-6">
+            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-white/20 text-xs sm:text-sm font-medium text-amber-300">
+              <span class="w-2 h-2 rounded-full bg-[#F59E0B] animate-pulse"></span>
+              <span>Avda. Herminio Giménez N.° 135 · Ciudad del Este</span>
+            </div>
+
+            <h1 class="font-heading font-extrabold text-3xl sm:text-5xl lg:text-[3.25rem] leading-tight tracking-tight text-white">
+              Tecnología al precio justo en Ciudad del Este
+            </h1>
+
+            <p class="text-base sm:text-lg text-slate-200 max-w-2xl leading-relaxed">
+              Celulares, notebooks, tablets y accesorios con garantía oficial. Retirá en el local o recibilo en tu casa, en todo el Paraguay.
+            </p>
+
+            <!-- Botones CTA -->
+            <div class="flex flex-col sm:flex-row gap-3.5 pt-2">
+              <a
+                href="#productos"
+                class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-[#1D4ED8] hover:bg-blue-600 border border-blue-400/30 text-white font-semibold text-base shadow-lg shadow-blue-950/40 transition"
+              >
+                <span>Ver productos</span>
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+                </svg>
+              </a>
+              <a
+                href="https://wa.me/595973111333?text=Hola!%20Quiero%20consultar%20por%20un%20producto"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-[#F59E0B] hover:bg-[#D97706] text-[#0F172A] font-bold text-base shadow-lg shadow-amber-950/30 transition"
+              >
+                <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
+                  <path d="M20.52 3.48A11.86 11.86 0 0012.07 0C5.5 0 .16 5.34.16 11.91c0 2.1.55 4.15 1.59 5.96L0 24l6.3-1.65a11.87 11.87 0 005.77 1.47h.01c6.57 0 11.91-5.34 11.91-11.91 0-3.18-1.24-6.17-3.47-8.43zM12.08 21.8h-.01a9.87 9.87 0 01-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 01-1.51-5.26c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 012.89 7c0 5.45-4.44 9.88-9.89 9.88z"/>
+                </svg>
+                <span>Consultar por WhatsApp</span>
+              </a>
+            </div>
+
+            <!-- Indicadores rápidos -->
+            <div class="grid grid-cols-3 gap-4 pt-4 border-t border-white/15 max-w-lg text-xs sm:text-sm">
+              <div>
+                <p class="font-heading font-bold text-lg sm:text-xl text-[#F59E0B]">12 meses</p>
+                <p class="text-slate-300">Garantía real con factura</p>
+              </div>
+              <div>
+                <p class="font-heading font-bold text-lg sm:text-xl text-white">29 equipos</p>
+                <p class="text-slate-300">En stock listo para entrega</p>
+              </div>
+              <div>
+                <p class="font-heading font-bold text-lg sm:text-xl text-[#F59E0B]">Todo el país</p>
+                <p class="text-slate-300">Delivery CDE y encomiendas</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Columna derecha: Banners de Promoción Interactivos -->
+          <div class="lg:col-span-5">
+            <div class="bg-white/10 backdrop-blur-md border border-white/15 rounded-2xl p-5 sm:p-6 shadow-2xl">
+              <div class="flex items-center justify-between mb-4">
+                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#F59E0B] text-[#0F172A] text-xs font-bold uppercase tracking-wider">
+                  Promos Vigentes
+                </span>
+                <div class="flex items-center gap-1.5" id="promo-dots">
+                  <button type="button" data-slide="0" class="promo-dot w-6 h-2 rounded-full bg-[#F59E0B] transition-all" aria-label="Promoción 1"></button>
+                  <button type="button" data-slide="1" class="promo-dot w-2 h-2 rounded-full bg-white/40 transition-all" aria-label="Promoción 2"></button>
+                  <button type="button" data-slide="2" class="promo-dot w-2 h-2 rounded-full bg-white/40 transition-all" aria-label="Promoción 3"></button>
+                </div>
+              </div>
+
+              <!-- Contenedor del Carrusel de Promociones -->
+              <div id="promo-carousel" class="space-y-3">
+                <!-- Tarjeta 1 -->
+                <div class="promo-card bg-white text-[#0F172A] rounded-xl p-4 shadow-sm border-l-4 border-[#F59E0B] transition-all">
+                  <div class="flex items-start gap-3">
+                    <div class="w-10 h-10 rounded-lg bg-blue-50 text-[#1D4ED8] flex items-center justify-center shrink-0">
+                      <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                      </svg>
+                    </div>
+                    <div>
+                      <span class="text-[11px] font-bold uppercase text-[#1D4ED8]">Promo 1 · Estudio y Trabajo</span>
+                      <p class="font-heading font-bold text-sm sm:text-base text-[#0F172A] mt-0.5">
+                        Vuelta a clases: notebooks desde Gs. 2.950.000
+                      </p>
+                      <p class="text-xs text-slate-500 mt-1">Acer Aspire 3 Core i3 disponible para entrega inmediata.</p>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Tarjeta 2 -->
+                <div class="promo-card bg-white text-[#0F172A] rounded-xl p-4 shadow-sm border-l-4 border-[#1D4ED8] transition-all">
+                  <div class="flex items-start gap-3">
+                    <div class="w-10 h-10 rounded-lg bg-amber-50 text-[#F59E0B] flex items-center justify-center shrink-0">
+                      <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M13 16V6a1 1 0 00-1-1H4a1 1 0 00-1 1v10a1 1 0 001 1h1m8-1a1 1 0 01-1 1H9m4-1V8a1 1 0 011-1h2.586a1 1 0 01.707.293l3.414 3.414a1 1 0 01.293.707V16a1 1 0 01-1 1h-1m-6-1a1 1 0 001 1h1M5 17a2 2 0 104 0m-4 0a2 2 0 114 0m6 0a2 2 0 104 0m-4 0a2 2 0 114 0" />
+                      </svg>
+                    </div>
+                    <div>
+                      <span class="text-[11px] font-bold uppercase text-[#D97706]">Promo 2 · Delivery Local</span>
+                      <p class="font-heading font-bold text-sm sm:text-base text-[#0F172A] mt-0.5">
+                        Envío gratis en compras desde Gs. 500.000 dentro de Ciudad del Este
+                      </p>
+                      <p class="text-xs text-slate-500 mt-1">Entrega rápida en moto directamente hasta tu domicilio.</p>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Tarjeta 3 -->
+                <div class="promo-card bg-white text-[#0F172A] rounded-xl p-4 shadow-sm border-l-4 border-[#F59E0B] transition-all">
+                  <div class="flex items-start gap-3">
+                    <div class="w-10 h-10 rounded-lg bg-blue-50 text-[#1D4ED8] flex items-center justify-center shrink-0">
+                      <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                      </svg>
+                    </div>
+                    <div>
+                      <span class="text-[11px] font-bold uppercase text-[#1D4ED8]">Promo 3 · Marca Propia</span>
+                      <p class="font-heading font-bold text-sm sm:text-base text-[#0F172A] mt-0.5">
+                        Combo accesorios: power bank + cable USB-C por Gs. 190.000
+                      </p>
+                      <p class="text-xs text-slate-500 mt-1">(Comprados por separado, Gs. 205.000 · ¡Ahorrás Gs. 15.000!)</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 3. PRODUCTOS DESTACADOS (#destacados) ==================== -->
+    <section id="destacados" class="py-14 sm:py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+        <div>
+          <span class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#1D4ED8] bg-blue-100/80 px-3 py-1 rounded-full mb-2">
+            Selección recomendada
+          </span>
+          <h2 class="font-heading font-bold text-2xl sm:text-4xl text-[#0F172A]">
+            Productos Destacados
+          </h2>
+          <p class="text-slate-600 mt-1.5 text-sm sm:text-base">
+            Los equipos más buscados en Ciudad del Este con garantía oficial de 12 meses y factura legal.
+          </p>
+        </div>
+        <a href="#productos" class="inline-flex items-center gap-1.5 text-sm font-semibold text-[#1D4ED8] hover:text-[#1E40AF]">
+          <span>Ver los 29 productos del catálogo</span>
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+          </svg>
+        </a>
+      </div>
+
+      <!-- Grid dinámico de destacados -->
+      <div id="featured-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+        <!-- Renderizado por JavaScript -->
+      </div>
+    </section>
+
+    <!-- ==================== 4. CATÁLOGO POR CATEGORÍAS (#productos) ==================== -->
+    <section id="productos" class="py-14 sm:py-20 bg-white border-y border-slate-200/80">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-10">
+          <span class="inline-block text-xs font-bold uppercase tracking-wider text-[#D97706] bg-amber-100 px-3 py-1 rounded-full mb-2">
+            Catálogo Oficial · IVA Incluido
+          </span>
+          <h2 class="font-heading font-bold text-2xl sm:text-4xl text-[#0F172A]">
+            Explorá nuestro catálogo completo
+          </h2>
+          <p class="text-slate-600 mt-2 text-sm sm:text-base">
+            Precios finales en Guaraníes (IVA incluido). Valor en USD solo de referencia (tipo de cambio ficticio: Gs. 7.400/USD).
+          </p>
+        </div>
+
+        <!-- Controles: Pestañas de Categoría + Buscador -->
+        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 mb-8 bg-[#F8FAFC] p-3 sm:p-4 rounded-2xl border border-slate-200">
+          <!-- Pestañas -->
+          <div class="flex flex-wrap gap-2" role="tablist" aria-label="Filtrar por categoría">
+            <button type="button" data-category="todos" class="cat-tab active px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-[#1D4ED8] text-white shadow-sm transition">
+              Todos (29)
+            </button>
+            <button type="button" data-category="celulares" class="cat-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-white text-slate-700 hover:bg-slate-100 border border-slate-200 transition">
+              Celulares (8)
+            </button>
+            <button type="button" data-category="notebooks" class="cat-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-white text-slate-700 hover:bg-slate-100 border border-slate-200 transition">
+              Notebooks y All-in-One (8)
+            </button>
+            <button type="button" data-category="tablets" class="cat-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-white text-slate-700 hover:bg-slate-100 border border-slate-200 transition">
+              Tablets (4)
+            </button>
+            <button type="button" data-category="accesorios" class="cat-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-white text-slate-700 hover:bg-slate-100 border border-slate-200 transition">
+              Accesorios (9)
+            </button>
+          </div>
+
+          <!-- Buscador -->
+          <div class="relative w-full lg:w-80">
+            <input
+              id="search-input"
+              type="text"
+              placeholder="Buscar modelo, marca o SKU..."
+              class="w-full pl-10 pr-4 py-2.5 rounded-xl bg-white border border-slate-300 text-sm text-[#0F172A] placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-[#1D4ED8] focus:border-transparent"
+            />
+            <svg class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M17 11a6 6 0 11-12 0 6 6 0 0112 0z" />
+            </svg>
+          </div>
+        </div>
+
+        <!-- Contador de resultados -->
+        <div class="flex items-center justify-between text-xs sm:text-sm text-slate-500 mb-5">
+          <p id="results-count">Mostrando 29 productos</p>
+          <p class="hidden sm:block">Reservá por WhatsApp sin cargo por 24 horas indicando el SKU.</p>
+        </div>
+
+        <!-- Grid del Catálogo -->
+        <div id="catalog-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+          <!-- Renderizado dinámico por JS -->
+        </div>
+
+        <!-- Mensaje cuando no hay resultados -->
+        <div id="empty-state" class="hidden text-center py-14 bg-[#F8FAFC] rounded-2xl border border-dashed border-slate-300">
+          <p class="font-heading font-bold text-lg text-[#0F172A]">No encontramos productos con ese filtro</p>
+          <p class="text-sm text-slate-500 mt-1">Probá con otro término de búsqueda o seleccioná "Todos (29)".</p>
+          <button id="reset-filters-btn" type="button" class="mt-4 px-4 py-2 rounded-xl bg-[#1D4ED8] text-white text-sm font-semibold hover:bg-[#1E40AF] transition">
+            Mostrar todos los productos
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 5. SERVICIOS / ¿POR QUÉ ELEGIRNOS? + NOSOTROS (#servicios) ==================== -->
+    <section id="servicios" class="py-14 sm:py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Bloque Nosotros + ¿Por qué elegirnos? -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start mb-16">
+        <!-- Historia Nosotros -->
+        <div class="lg:col-span-5 bg-white p-6 sm:p-8 rounded-2xl border border-slate-200 shadow-sm">
+          <span class="inline-block text-xs font-bold uppercase tracking-wider text-[#1D4ED8] bg-blue-50 px-3 py-1 rounded-full mb-3">
+            Sobre Nosotros · Desde 2015
+          </span>
+          <h2 class="font-heading font-bold text-2xl sm:text-3xl text-[#0F172A] mb-4">
+            Tu punto tecnológico de confianza en Ciudad del Este
+          </h2>
+          <p class="text-slate-600 text-sm sm:text-base leading-relaxed mb-4">
+            <strong>Oso Tecno</strong> nació en 2015 como un pequeño puesto sobre la avenida Herminio Giménez y hoy es un punto de referencia tecnológico en Ciudad del Este.
+          </p>
+          <p class="text-slate-600 text-sm sm:text-base leading-relaxed mb-5">
+            Trabajamos con marcas líderes como <strong>Samsung, Apple, Xiaomi, HP, Acer y Dell</strong>, ofreciendo equipos nuevos con factura y garantía real de 12 meses. Gracias a nuestra ubicación en la zona de frontera conseguimos precios competitivos que trasladamos directamente al cliente. Atendemos de forma personalizada por WhatsApp, ayudamos a elegir el equipo según tu presupuesto y enviamos a todo el Paraguay.
+          </p>
+          <div class="p-4 rounded-xl bg-[#F8FAFC] border border-slate-200 flex items-center gap-3">
+            <div class="w-10 h-10 rounded-xl bg-[#F59E0B]/15 text-[#D97706] flex items-center justify-center shrink-0 font-heading font-extrabold">
+              10+
+            </div>
+            <p class="text-xs sm:text-sm text-slate-700 font-medium">
+              Años acompañando a estudiantes, profesionales y familias en Alto Paraná y todo el país.
+            </p>
+          </div>
+        </div>
+
+        <!-- 4 Pilares ¿Por qué elegirnos? -->
+        <div class="lg:col-span-7">
+          <div class="mb-6">
+            <span class="text-xs font-bold uppercase tracking-wider text-[#D97706]">Nuestros Diferenciales</span>
+            <h2 class="font-heading font-bold text-2xl sm:text-3xl text-[#0F172A] mt-1">
+              ¿Por qué elegirnos?
+            </h2>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+            <!-- Pilar 1 -->
+            <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm hover:border-[#1D4ED8]/40 transition">
+              <div class="w-11 h-11 rounded-xl bg-blue-50 text-[#1D4ED8] flex items-center justify-center mb-4">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+              </div>
+              <h3 class="font-heading font-bold text-lg text-[#0F172A]">1. Precios de frontera</h3>
+              <p class="text-sm text-slate-600 mt-1.5 leading-relaxed">
+                Compramos directo y trasladamos el ahorro al precio final, con transparencia total en Guaraníes y USD.
+              </p>
+            </div>
+
+            <!-- Pilar 2 -->
+            <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm hover:border-[#1D4ED8]/40 transition">
+              <div class="w-11 h-11 rounded-xl bg-amber-50 text-[#F59E0B] flex items-center justify-center mb-4">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                </svg>
+              </div>
+              <h3 class="font-heading font-bold text-lg text-[#0F172A]">2. Garantía real</h3>
+              <p class="text-sm text-slate-600 mt-1.5 leading-relaxed">
+                12 meses con factura en equipos nuevos (celulares, notebooks y tablets) y 6 meses en accesorios.
+              </p>
+            </div>
+
+            <!-- Pilar 3 -->
+            <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm hover:border-[#1D4ED8]/40 transition">
+              <div class="w-11 h-11 rounded-xl bg-blue-50 text-[#1D4ED8] flex items-center justify-center mb-4">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z" />
+                </svg>
+              </div>
+              <h3 class="font-heading font-bold text-lg text-[#0F172A]">3. Atención personalizada</h3>
+              <p class="text-sm text-slate-600 mt-1.5 leading-relaxed">
+                Te ayudamos a elegir por WhatsApp según tu presupuesto y necesidades de estudio, trabajo o gaming.
+              </p>
+            </div>
+
+            <!-- Pilar 4 -->
+            <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm hover:border-[#1D4ED8]/40 transition">
+              <div class="w-11 h-11 rounded-xl bg-amber-50 text-[#F59E0B] flex items-center justify-center mb-4">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+              </div>
+              <h3 class="font-heading font-bold text-lg text-[#0F172A]">4. Envíos a todo el país</h3>
+              <p class="text-sm text-slate-600 mt-1.5 leading-relaxed">
+                Retiro sin costo en el local, delivery en moto dentro de CDE o encomienda nacional a todo Paraguay.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tarjetas de Servicios y Políticas Comerciales -->
+      <div class="bg-[#0F172A] text-white rounded-3xl p-6 sm:p-10 shadow-xl">
+        <div class="max-w-2xl mb-8">
+          <span class="text-xs font-bold uppercase tracking-wider text-[#F59E0B]">Transparencia y Respaldo</span>
+          <h3 class="font-heading font-bold text-2xl sm:text-3xl mt-1">Servicios y Políticas Comerciales</h3>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+          <!-- Política 1: Garantía -->
+          <div class="bg-white/5 border border-white/10 rounded-2xl p-5">
+            <div class="text-[#F59E0B] font-heading font-bold text-base mb-2 flex items-center gap-2">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+              </svg>
+              <span>Garantía</span>
+            </div>
+            <p class="text-sm text-slate-300 leading-relaxed">
+              <strong>12 meses</strong> en celulares, notebooks y tablets; <strong>6 meses</strong> en accesorios. Todos los equipos se entregan con factura legal.
+            </p>
+          </div>
+
+          <!-- Política 2: Medios de pago -->
+          <div class="bg-white/5 border border-white/10 rounded-2xl p-5">
+            <div class="text-[#F59E0B] font-heading font-bold text-base mb-2 flex items-center gap-2">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z" />
+              </svg>
+              <span>Medios de pago</span>
+            </div>
+            <p class="text-sm text-slate-300 leading-relaxed">
+              Efectivo en guaraníes o dólares, tarjetas de débito y crédito (<strong>Visa / Mastercard</strong>) hasta <strong>12 cuotas</strong>, y transferencia bancaria.
+            </p>
+          </div>
+
+          <!-- Política 3: Envíos -->
+          <div class="bg-white/5 border border-white/10 rounded-2xl p-5">
+            <div class="text-[#F59E0B] font-heading font-bold text-base mb-2 flex items-center gap-2">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+              </svg>
+              <span>Envíos</span>
+            </div>
+            <ul class="text-sm text-slate-300 space-y-1.5 list-disc pl-4">
+              <li>Retiro sin costo en el local (Avda. Herminio Giménez 135).</li>
+              <li>Delivery en moto en CDE: gratis desde Gs. 500.000.</li>
+              <li>Encomiendas a todo Paraguay a cargo del cliente.</li>
+            </ul>
+          </div>
+
+          <!-- Política 4: Cambios y devoluciones -->
+          <div class="bg-white/5 border border-white/10 rounded-2xl p-5">
+            <div class="text-[#F59E0B] font-heading font-bold text-base mb-2 flex items-center gap-2">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15" />
+              </svg>
+              <span>Cambios y devoluciones</span>
+            </div>
+            <p class="text-sm text-slate-300 leading-relaxed">
+              Hasta <strong>7 días</strong> presentando la factura, con el producto sin uso y en su caja original intacta.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 6. TESTIMONIOS (#testimonios) ==================== -->
+    <section id="testimonios" class="py-14 sm:py-20 bg-white border-t border-slate-200/80">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-12">
+          <span class="inline-block text-xs font-bold uppercase tracking-wider text-[#1D4ED8] bg-blue-50 px-3 py-1 rounded-full mb-2">
+            Experiencias Reales (Datos Ficticios Didácticos)
+          </span>
+          <h2 class="font-heading font-bold text-2xl sm:text-4xl text-[#0F172A]">
+            Lo que dicen nuestros clientes
+          </h2>
+          <p class="text-slate-600 mt-2 text-sm sm:text-base">
+            Compradores de Ciudad del Este y todo Alto Paraná confían en nuestra atención y respaldo.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <!-- Testimonio 1 -->
+          <article class="bg-[#F8FAFC] p-6 sm:p-7 rounded-2xl border border-slate-200 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <div class="flex text-[#F59E0B]" aria-label="Calificación 5 de 5">
+                  ★★★★★
+                </div>
+                <span class="text-xs font-bold px-2.5 py-1 rounded-full bg-amber-100 text-[#D97706]">5/5</span>
+              </div>
+              <p class="text-slate-700 text-sm sm:text-base italic leading-relaxed">
+                "Compré el Redmi Note 15 y llegó al día siguiente a Hernandarias. Excelente precio."
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-slate-200 flex items-center gap-3">
+              <div class="w-10 h-10 rounded-full bg-[#1D4ED8] text-white font-heading font-bold flex items-center justify-center text-sm">
+                MR
+              </div>
+              <div>
+                <p class="font-heading font-bold text-sm text-[#0F172A]">Marcos R.</p>
+                <p class="text-xs text-slate-500">Ciudad del Este</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Testimonio 2 -->
+          <article class="bg-[#F8FAFC] p-6 sm:p-7 rounded-2xl border border-slate-200 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <div class="flex text-[#F59E0B]" aria-label="Calificación 5 de 5">
+                  ★★★★★
+                </div>
+                <span class="text-xs font-bold px-2.5 py-1 rounded-full bg-amber-100 text-[#D97706]">5/5</span>
+              </div>
+              <p class="text-slate-700 text-sm sm:text-base italic leading-relaxed">
+                "Me ayudaron a elegir la notebook para la facultad por WhatsApp. Muy buena atención."
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-slate-200 flex items-center gap-3">
+              <div class="w-10 h-10 rounded-full bg-[#1D4ED8] text-white font-heading font-bold flex items-center justify-center text-sm">
+                CD
+              </div>
+              <div>
+                <p class="font-heading font-bold text-sm text-[#0F172A]">Camila D.</p>
+                <p class="text-xs text-slate-500">Presidente Franco</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Testimonio 3 -->
+          <article class="bg-[#F8FAFC] p-6 sm:p-7 rounded-2xl border border-slate-200 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <div class="flex text-[#F59E0B]" aria-label="Calificación 4 de 5">
+                  ★★★★<span class="text-slate-300">★</span>
+                </div>
+                <span class="text-xs font-bold px-2.5 py-1 rounded-full bg-amber-100 text-[#D97706]">4/5</span>
+              </div>
+              <p class="text-slate-700 text-sm sm:text-base italic leading-relaxed">
+                "Garantía de verdad: me cambiaron el cargador sin hacer problema."
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-slate-200 flex items-center gap-3">
+              <div class="w-10 h-10 rounded-full bg-[#1D4ED8] text-white font-heading font-bold flex items-center justify-center text-sm">
+                LA
+              </div>
+              <div>
+                <p class="font-heading font-bold text-sm text-[#0F172A]">Luis A.</p>
+                <p class="text-xs text-slate-500">Los Cedrales</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 7. PREGUNTAS FRECUENTES (#faq) ==================== -->
+    <section id="faq" class="py-14 sm:py-20 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-10">
+        <span class="inline-block text-xs font-bold uppercase tracking-wider text-[#D97706] bg-amber-100 px-3 py-1 rounded-full mb-2">
+          Resolvé tus dudas
+        </span>
+        <h2 class="font-heading font-bold text-2xl sm:text-4xl text-[#0F172A]">
+          Preguntas Frecuentes (FAQ)
+        </h2>
+      </div>
+
+      <div class="space-y-3" id="faq-accordion">
+        <!-- FAQ 1 -->
+        <div class="faq-item bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm">
+          <button type="button" class="faq-trigger w-full flex items-center justify-between p-5 text-left font-heading font-semibold text-base text-[#0F172A] hover:bg-slate-50 transition" aria-expanded="true">
+            <span>1. ¿Hacen envíos a otras ciudades?</span>
+            <svg class="faq-icon w-5 h-5 text-[#1D4ED8] rotate-180 transition-transform shrink-0 ml-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+            </svg>
+          </button>
+          <div class="faq-content px-5 pb-5 text-sm sm:text-base text-slate-600 border-t border-slate-100 pt-3">
+            Sí, enviamos a todo el Paraguay por encomienda. Dentro de Ciudad del Este el delivery es gratis desde Gs. 500.000.
+          </div>
+        </div>
+
+        <!-- FAQ 2 -->
+        <div class="faq-item bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm">
+          <button type="button" class="faq-trigger w-full flex items-center justify-between p-5 text-left font-heading font-semibold text-base text-[#0F172A] hover:bg-slate-50 transition" aria-expanded="false">
+            <span>2. ¿Los precios incluyen IVA?</span>
+            <svg class="faq-icon w-5 h-5 text-[#1D4ED8] transition-transform shrink-0 ml-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+            </svg>
+          </button>
+          <div class="faq-content hidden px-5 pb-5 text-sm sm:text-base text-slate-600 border-t border-slate-100 pt-3">
+            Sí, todos los precios publicados son finales e incluyen factura.
+          </div>
+        </div>
+
+        <!-- FAQ 3 -->
+        <div class="faq-item bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm">
+          <button type="button" class="faq-trigger w-full flex items-center justify-between p-5 text-left font-heading font-semibold text-base text-[#0F172A] hover:bg-slate-50 transition" aria-expanded="false">
+            <span>3. ¿Puedo pagar en dólares?</span>
+            <svg class="faq-icon w-5 h-5 text-[#1D4ED8] transition-transform shrink-0 ml-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+            </svg>
+          </button>
+          <div class="faq-content hidden px-5 pb-5 text-sm sm:text-base text-slate-600 border-t border-slate-100 pt-3">
+            Sí, se acepta efectivo en USD al cambio del día.
+          </div>
+        </div>
+
+        <!-- FAQ 4 -->
+        <div class="faq-item bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm">
+          <button type="button" class="faq-trigger w-full flex items-center justify-between p-5 text-left font-heading font-semibold text-base text-[#0F172A] hover:bg-slate-50 transition" aria-expanded="false">
+            <span>4. ¿Qué garantía tienen los equipos?</span>
+            <svg class="faq-icon w-5 h-5 text-[#1D4ED8] transition-transform shrink-0 ml-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+            </svg>
+          </button>
+          <div class="faq-content hidden px-5 pb-5 text-sm sm:text-base text-slate-600 border-t border-slate-100 pt-3">
+            12 meses en celulares, notebooks y tablets; 6 meses en accesorios, siempre con factura.
+          </div>
+        </div>
+
+        <!-- FAQ 5 -->
+        <div class="faq-item bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm">
+          <button type="button" class="faq-trigger w-full flex items-center justify-between p-5 text-left font-heading font-semibold text-base text-[#0F172A] hover:bg-slate-50 transition" aria-expanded="false">
+            <span>5. ¿Cómo reservo un producto?</span>
+            <svg class="faq-icon w-5 h-5 text-[#1D4ED8] transition-transform shrink-0 ml-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+            </svg>
+          </button>
+          <div class="faq-content hidden px-5 pb-5 text-sm sm:text-base text-slate-600 border-t border-slate-100 pt-3">
+            Escribinos por WhatsApp con tu nombre y el SKU del producto; lo reservamos 24 horas sin cargo.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 8. CONTACTO + MAPA (#contacto) ==================== -->
+    <section id="contacto" class="py-14 sm:py-20 bg-white border-t border-slate-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+          <!-- Información de contacto -->
+          <div class="lg:col-span-5 flex flex-col justify-between bg-[#F8FAFC] p-6 sm:p-8 rounded-2xl border border-slate-200">
+            <div>
+              <span class="inline-block text-xs font-bold uppercase tracking-wider text-[#1D4ED8] bg-blue-100 px-3 py-1 rounded-full mb-2">
+                Visitanos o Escribinos
+              </span>
+              <h2 class="font-heading font-bold text-2xl sm:text-3xl text-[#0F172A]">
+                Contacto y Ubicación
+              </h2>
+              <p class="text-sm text-slate-600 mt-2">
+                Estamos en el corazón comercial de Ciudad del Este listos para asesorarte.
+              </p>
+
+              <div class="mt-6 space-y-4 text-sm">
+                <!-- Dirección -->
+                <div class="flex items-start gap-3.5">
+                  <div class="w-10 h-10 rounded-xl bg-blue-100 text-[#1D4ED8] flex items-center justify-center shrink-0">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                    </svg>
+                  </div>
+                  <div>
+                    <p class="font-heading font-bold text-[#0F172A]">Dirección</p>
+                    <p class="text-slate-600">Avda. Herminio Giménez N.° 135, Ciudad del Este, Alto Paraná, CP 100163</p>
+                    <p class="text-xs text-slate-400 mt-0.5">Coordenadas: -25.5163, -54.6167</p>
+                  </div>
+                </div>
+
+                <!-- Teléfono / WhatsApp -->
+                <div class="flex items-start gap-3.5">
+                  <div class="w-10 h-10 rounded-xl bg-amber-100 text-[#D97706] flex items-center justify-center shrink-0">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                    </svg>
+                  </div>
+                  <div>
+                    <p class="font-heading font-bold text-[#0F172A]">Teléfono y WhatsApp</p>
+                    <a href="https://wa.me/595973111333?text=Hola!%20Quiero%20consultar%20por%20un%20producto" target="_blank" rel="noopener noreferrer" class="text-[#1D4ED8] font-semibold hover:underline">
+                      +595 973 111 333
+                    </a>
+                  </div>
+                </div>
+
+                <!-- Email -->
+                <div class="flex items-start gap-3.5">
+                  <div class="w-10 h-10 rounded-xl bg-blue-100 text-[#1D4ED8] flex items-center justify-center shrink-0">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                    </svg>
+                  </div>
+                  <div>
+                    <p class="font-heading font-bold text-[#0F172A]">Correo Electrónico</p>
+                    <a href="mailto:osotecno_135@gmail.com" class="text-slate-600 hover:text-[#1D4ED8]">
+                      osotecno_135@gmail.com
+                    </a>
+                  </div>
+                </div>
+
+                <!-- Horario -->
+                <div class="flex items-start gap-3.5">
+                  <div class="w-10 h-10 rounded-xl bg-amber-100 text-[#D97706] flex items-center justify-center shrink-0">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                    </svg>
+                  </div>
+                  <div>
+                    <p class="font-heading font-bold text-[#0F172A]">Horario de Atención</p>
+                    <p class="text-slate-600">Lunes a viernes: 08:00–18:30</p>
+                    <p class="text-slate-600">Sábados: 08:00–13:00 · Domingos: cerrado</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-8 pt-5 border-t border-slate-200">
+              <a
+                href="https://wa.me/595973111333?text=Hola!%20Quiero%20consultar%20por%20un%20producto"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="w-full inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl bg-[#1D4ED8] hover:bg-[#1E40AF] text-white font-semibold shadow-sm transition"
+              >
+                <span>Escribir ahora por WhatsApp</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Mapa Embebido (Coordenadas -25.5163, -54.6167) -->
+          <div class="lg:col-span-7 rounded-2xl overflow-hidden border border-slate-200 shadow-sm min-h-[340px] flex flex-col bg-slate-100">
+            <iframe
+              title="Ubicación de Oso Tecno en Ciudad del Este"
+              src="https://www.openstreetmap.org/export/embed.html?bbox=-54.6267%2C-25.5233%2C-54.6067%2C-25.5093&amp;layer=mapnik&amp;marker=-25.5163%2C-54.6167"
+              class="w-full h-full flex-1 min-h-[320px] border-0"
+              loading="lazy"
+            ></iframe>
+            <div class="bg-[#F8FAFC] px-4 py-2.5 border-t border-slate-200 flex items-center justify-between text-xs text-slate-500">
+              <span>Avda. Herminio Giménez N.° 135, Ciudad del Este (-25.5163, -54.6167)</span>
+              <a
+                href="https://www.google.com/maps/search/?api=1&query=-25.5163,-54.6167"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-[#1D4ED8] font-semibold hover:underline"
+              >
+                Abrir en Google Maps ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== 9. FOOTER ==================== -->
+  <footer class="bg-[#0F172A] text-slate-300 pt-12 pb-8 border-t border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 pb-8 border-b border-slate-800">
+        <!-- Columna 1: Marca -->
+        <div>
+          <div class="flex items-center gap-2.5 mb-3">
+            <div class="w-9 h-9 rounded-xl bg-[#1D4ED8] text-white flex items-center justify-center font-heading font-extrabold">
+              OT
+            </div>
+            <span class="font-heading font-extrabold text-xl text-white">Oso <span class="text-[#F59E0B]">Tecno</span></span>
+          </div>
+          <p class="text-sm text-slate-400 leading-relaxed">
+            "Tecnología al precio justo, en el corazón de Ciudad del Este"
+          </p>
+          <p class="text-xs text-slate-400 mt-3">
+            Razón social: <strong class="text-slate-200">Oso Tecno S.R.L.</strong> · RUC: <strong class="text-slate-200">80012345-6</strong>
+          </p>
+        </div>
+
+        <!-- Columna 2: Enlaces rápidos -->
+        <div>
+          <h3 class="font-heading font-bold text-white text-sm uppercase tracking-wider mb-3">Secciones</h3>
+          <ul class="space-y-2 text-sm text-slate-400">
+            <li><a href="#inicio" class="hover:text-white transition">Inicio y Promociones</a></li>
+            <li><a href="#destacados" class="hover:text-white transition">Productos Destacados</a></li>
+            <li><a href="#productos" class="hover:text-white transition">Catálogo por Categorías</a></li>
+            <li><a href="#servicios" class="hover:text-white transition">Garantía, Pagos y Envíos</a></li>
+            <li><a href="#faq" class="hover:text-white transition">Preguntas Frecuentes</a></li>
+          </ul>
+        </div>
+
+        <!-- Columna 3: Redes Sociales Ficticias -->
+        <div>
+          <h3 class="font-heading font-bold text-white text-sm uppercase tracking-wider mb-3">Redes Sociales y Contacto</h3>
+          <ul class="space-y-2 text-sm text-slate-400">
+            <li>
+              <a href="https://facebook.com/osotecno" target="_blank" rel="noopener noreferrer" class="hover:text-[#F59E0B] transition">
+                Facebook: @osotecno
+              </a>
+            </li>
+            <li>
+              <a href="https://instagram.com/osotecno" target="_blank" rel="noopener noreferrer" class="hover:text-[#F59E0B] transition">
+                Instagram: @osotecno
+              </a>
+            </li>
+            <li>
+              <a href="https://tiktok.com/@osotecno" target="_blank" rel="noopener noreferrer" class="hover:text-[#F59E0B] transition">
+                TikTok: @osotecno
+              </a>
+            </li>
+            <li>
+              <a href="https://wa.me/595973111333" target="_blank" rel="noopener noreferrer" class="hover:text-[#F59E0B] transition">
+                WhatsApp: +595 973 111 333
+              </a>
+            </li>
+            <li>
+              <a href="mailto:osotecno_135@gmail.com" class="hover:text-[#F59E0B] transition">
+                Email: osotecno_135@gmail.com
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Nota didáctica y Copyright -->
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
+        <p>© 2026 Oso Tecno. Todos los derechos reservados.</p>
+        <p class="text-center sm:text-right text-slate-500">
+          Nota: Datos ficticios preparados con fines exclusivamente didácticos (RUC 80012345-6, precios, redes y testimonios).
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== BOTÓN FLOTANTE DE WHATSAPP ==================== -->
+  <a
+    href="https://wa.me/595973111333?text=Hola!%20Quiero%20consultar%20por%20un%20producto"
+    target="_blank"
+    rel="noopener noreferrer"
+    class="fixed bottom-5 right-5 z-40 inline-flex items-center gap-2.5 px-4 py-3.5 rounded-full bg-[#16A34A] hover:bg-[#15803D] text-white font-semibold text-sm shadow-xl shadow-slate-900/30 transition transform hover:scale-105"
+    aria-label="Consultar por WhatsApp"
+  >
+    <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
+      <path d="M20.52 3.48A11.86 11.86 0 0012.07 0C5.5 0 .16 5.34.16 11.91c0 2.1.55 4.15 1.59 5.96L0 24l6.3-1.65a11.87 11.87 0 005.77 1.47h.01c6.57 0 11.91-5.34 11.91-11.91 0-3.18-1.24-6.17-3.47-8.43zM12.08 21.8h-.01a9.87 9.87 0 01-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 01-1.51-5.26c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 012.89 7c0 5.45-4.44 9.88-9.89 9.88z"/>
+    </svg>
+    <span class="hidden sm:inline">¿Consultas? Escribinos</span>
+  </a>
+
+  <!-- ==================== DRAWER LATERAL: LISTA DE CONSULTA RÁPIDA ==================== -->
+  <div id="cart-drawer" class="fixed inset-0 z-50 hidden" role="dialog" aria-modal="true" aria-labelledby="cart-title">
+    <!-- Backdrop -->
+    <div id="cart-backdrop" class="fixed inset-0 bg-slate-900/60 backdrop-blur-xs"></div>
+
+    <!-- Panel -->
+    <div class="fixed inset-y-0 right-0 max-w-md w-full bg-white shadow-2xl flex flex-col animate-slide-in">
+      <div class="p-5 border-b border-slate-200 flex items-center justify-between">
+        <div>
+          <h3 id="cart-title" class="font-heading font-bold text-lg text-[#0F172A]">Mi Lista de Consulta</h3>
+          <p class="text-xs text-slate-500">Armá tu selección y enviala junta por WhatsApp</p>
+        </div>
+        <button id="close-cart-btn" type="button" class="p-2 rounded-xl text-slate-500 hover:bg-slate-100" aria-label="Cerrar panel">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- Items -->
+      <div id="cart-items-container" class="flex-1 overflow-y-auto p-5 space-y-3">
+        <!-- Renderizado dinámico -->
+      </div>
+
+      <!-- Footer del Drawer -->
+      <div class="p-5 border-t border-slate-200 bg-[#F8FAFC] space-y-3">
+        <div class="flex items-center justify-between text-sm">
+          <span class="text-slate-600 font-medium">Total estimado (IVA inc.):</span>
+          <span id="cart-total-pyg" class="font-heading font-bold text-lg text-[#0F172A]">Gs. 0</span>
+        </div>
+        <div class="flex items-center justify-between text-xs text-slate-500">
+          <span>Referencia USD (Gs. 7.400):</span>
+          <span id="cart-total-usd">USD 0</span>
+        </div>
+
+        <a
+          id="send-cart-whatsapp"
+          href="https://wa.me/595973111333?text=Hola!%20Quiero%20consultar%20por%20un%20producto"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="w-full inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl bg-[#1D4ED8] hover:bg-[#1E40AF] text-white font-semibold text-sm shadow-sm transition"
+        >
+          <span>Enviar consulta por WhatsApp</span>
+        </a>
+
+        <button id="clear-cart-btn" type="button" class="w-full py-2 text-xs font-semibold text-slate-500 hover:text-red-600 transition">
+          Vaciar lista
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast de notificación -->
+  <div id="toast-notification" class="fixed bottom-20 right-5 z-50 hidden bg-[#0F172A] text-white text-xs sm:text-sm font-medium px-4 py-3 rounded-xl shadow-lg border border-slate-700">
+    Producto agregado a tu lista de consulta
+  </div>
+
+  <!-- ==================== JAVASCRIPT: CATÁLOGO DE 29 PRODUCTOS Y LÓGICA ==================== -->
+  <script>
+    // Catálogo exacto de los 29 productos especificado en el SRS y datos.md
+    const productos = [
+      // --- CELULARES (8) ---
+      {
+        id: "celulares-samsung-galaxy-s26-ultra-5g",
+        sku: "PEP-CEL-001",
+        categoria: "celulares",
+        categoriaLabel: "Celulares",
+        marca: "Samsung",
+        modelo: "Samsung Galaxy S26 Ultra 5G",
+        descripcion: "12 GB RAM / 512 GB / pantalla 6.9 pulgadas / 200 MP",
+        precio_pyg: 9990000,
+        precio_pyg_texto: "Gs. 9.990.000",
+        precio_usd_ref: 1350,
+        stock: 4,
+        destacado: true
+      },
+      {
+        id: "celulares-samsung-galaxy-s26-5g",
+        sku: "PEP-CEL-002",
+        categoria: "celulares",
+        categoriaLabel: "Celulares",
+        marca: "Samsung",
+        modelo: "Samsung Galaxy S26 5G",
+        descripcion: "8 GB RAM / 256 GB / pantalla 6.2 pulgadas",
+        precio_pyg: 6850000,
+        precio_pyg_texto: "Gs. 6.850.000",
+        precio_usd_ref: 925,
+        stock: 6,
+        destacado: true
+      },
+      {
+        id: "celulares-samsung-galaxy-s25-5g",
+        sku: "PEP-CEL-003",
+        categoria: "celulares",
+        categoriaLabel: "Celulares",
+        marca: "Samsung",
+        modelo: "Samsung Galaxy S25 5G",
+        descripcion: "8 GB RAM / 256 GB / pantalla 6.2 pulgadas",
+        precio_pyg: 5490000,
+        precio_pyg_texto: "Gs. 5.490.000",
+        precio_usd_ref: 740,
+        stock: 7,
+        destacado: false
+      },
+      {
+        id: "celulares-apple-iphone-18-pro-max",
+        sku: "PEP-CEL-004",
+        categoria: "celulares",
+        categoriaLabel: "Celulares",
+        marca: "Apple",
+        modelo: "Apple iPhone 18 Pro Max",
+        descripcion: "256 GB / pantalla 6.9 pulgadas",
+        precio_pyg: 9450000,
+        precio_pyg_texto: "Gs. 9.450.000",
+        precio_usd_ref: 1275,
+        stock: 3,
+        destacado: true
+      },
+      {
+        id: "celulares-apple-iphone-18",
+        sku: "PEP-CEL-005",
+        categoria: "celulares",
+        categoriaLabel: "Celulares",
+        marca: "Apple",
+        modelo: "Apple iPhone 18",
+        descripcion: "128 GB / pantalla 6.1 pulgadas",
+        precio_pyg: 6290000,
+        precio_pyg_texto: "Gs. 6.290.000",
+        precio_usd_ref: 850,
+        stock: 5,
+        destacado: false
+      },
+      {
+        id: "celulares-xiaomi-redmi-note-15",
+        sku: "PEP-CEL-006",
+        categoria: "celulares",
+        categoriaLabel: "Celulares",
+        marca: "Xiaomi",
+        modelo: "Xiaomi Redmi Note 15",
+        descripcion: "8 GB RAM / 256 GB / pantalla AMOLED 6.7 pulgadas / 108 MP",
+        precio_pyg: 1850000,
+        precio_pyg_texto: "Gs. 1.850.000",
+        precio_usd_ref: 250,
+        stock: 15,
+        destacado: true
+      },
+      {
+        id: "celulares-oukitel-c26-pro",
+        sku: "PEP-CEL-007",
+        categoria: "celulares",
+        categoriaLabel: "Celulares",
+        marca: "Oukitel",
+        modelo: "Oukitel C26 Pro",
+        descripcion: "8 GB RAM / 128 GB / reforzado anti-golpes / batería 6.000 mAh",
+        precio_pyg: 990000,
+        precio_pyg_texto: "Gs. 990.000",
+        precio_usd_ref: 135,
+        stock: 10,
+        destacado: false
+      },
+      {
+        id: "celulares-honor-x7c",
+        sku: "PEP-CEL-008",
+        categoria: "celulares",
+        categoriaLabel: "Celulares",
+        marca: "Honor",
+        modelo: "Honor X7c",
+        descripcion: "8 GB RAM / 128 GB / pantalla 6.8 pulgadas / batería 5.200 mAh",
+        precio_pyg: 1190000,
+        precio_pyg_texto: "Gs. 1.190.000",
+        precio_usd_ref: 160,
+        stock: 12,
+        destacado: false
+      },
+
+      // --- NOTEBOOKS Y ALL-IN-ONE (8) ---
+      {
+        id: "notebooks-hp-15-fd0-core-i5",
+        sku: "PEP-NOT-001",
+        categoria: "notebooks",
+        categoriaLabel: "Notebooks y All-in-One",
+        marca: "HP",
+        modelo: "HP 15-fd0 Core i5",
+        descripcion: "15.6 pulgadas / i5-1335U / 16 GB / SSD 512 GB",
+        precio_pyg: 3980000,
+        precio_pyg_texto: "Gs. 3.980.000",
+        precio_usd_ref: 540,
+        stock: 6,
+        destacado: true
+      },
+      {
+        id: "notebooks-hp-17-cn0-core-i5",
+        sku: "PEP-NOT-002",
+        categoria: "notebooks",
+        categoriaLabel: "Notebooks y All-in-One",
+        marca: "HP",
+        modelo: "HP 17-cn0 Core i5",
+        descripcion: "17.3 pulgadas / i5-1235U / 8 GB / SSD 512 GB",
+        precio_pyg: 4650000,
+        precio_pyg_texto: "Gs. 4.650.000",
+        precio_usd_ref: 630,
+        stock: 4,
+        destacado: false
+      },
+      {
+        id: "notebooks-hp-all-in-one-21-5",
+        sku: "PEP-NOT-003",
+        categoria: "notebooks",
+        categoriaLabel: "Notebooks y All-in-One",
+        marca: "HP",
+        modelo: "HP All-in-One 21.5",
+        descripcion: "PC todo en uno 21.5 pulgadas / i3 / 8 GB / SSD 256 GB",
+        precio_pyg: 3450000,
+        precio_pyg_texto: "Gs. 3.450.000",
+        precio_usd_ref: 465,
+        stock: 3,
+        destacado: false
+      },
+      {
+        id: "notebooks-acer-aspire-5-core-i5",
+        sku: "PEP-NOT-004",
+        categoria: "notebooks",
+        categoriaLabel: "Notebooks y All-in-One",
+        marca: "Acer",
+        modelo: "Acer Aspire 5 Core i5",
+        descripcion: "15.6 pulgadas / i5-1335U / 8 GB / SSD 512 GB",
+        precio_pyg: 3780000,
+        precio_pyg_texto: "Gs. 3.780.000",
+        precio_usd_ref: 510,
+        stock: 5,
+        destacado: false
+      },
+      {
+        id: "notebooks-acer-aspire-3-core-i3",
+        sku: "PEP-NOT-005",
+        categoria: "notebooks",
+        categoriaLabel: "Notebooks y All-in-One",
+        marca: "Acer",
+        modelo: "Acer Aspire 3 Core i3",
+        descripcion: "15.6 pulgadas / i3-N305 / 8 GB / SSD 256 GB",
+        precio_pyg: 2950000,
+        precio_pyg_texto: "Gs. 2.950.000",
+        precio_usd_ref: 400,
+        stock: 8,
+        destacado: false
+      },
+      {
+        id: "notebooks-acer-nitro-v-15-gamer",
+        sku: "PEP-NOT-006",
+        categoria: "notebooks",
+        categoriaLabel: "Notebooks y All-in-One",
+        marca: "Acer",
+        modelo: "Acer Nitro V 15 Gamer",
+        descripcion: "15.6 pulgadas / i5-13420H / 16 GB / RTX 2050 / SSD 512 GB",
+        precio_pyg: 5980000,
+        precio_pyg_texto: "Gs. 5.980.000",
+        precio_usd_ref: 810,
+        stock: 3,
+        destacado: true
+      },
+      {
+        id: "notebooks-dell-inspiron-15-3520",
+        sku: "PEP-NOT-007",
+        categoria: "notebooks",
+        categoriaLabel: "Notebooks y All-in-One",
+        marca: "Dell",
+        modelo: "Dell Inspiron 15 3520",
+        descripcion: "15.6 pulgadas / i5-1235U / 8 GB / SSD 512 GB",
+        precio_pyg: 4150000,
+        precio_pyg_texto: "Gs. 4.150.000",
+        precio_usd_ref: 560,
+        stock: 5,
+        destacado: false
+      },
+      {
+        id: "notebooks-dell-inspiron-17-core-i7",
+        sku: "PEP-NOT-008",
+        categoria: "notebooks",
+        categoriaLabel: "Notebooks y All-in-One",
+        marca: "Dell",
+        modelo: "Dell Inspiron 17 Core i7",
+        descripcion: "17.3 pulgadas / i7-1355U / 16 GB / SSD 512 GB",
+        precio_pyg: 5480000,
+        precio_pyg_texto: "Gs. 5.480.000",
+        precio_usd_ref: 740,
+        stock: 2,
+        destacado: false
+      },
+
+      // --- TABLETS (4) ---
+      {
+        id: "tablets-samsung-galaxy-tab-a11",
+        sku: "PEP-TAB-001",
+        categoria: "tablets",
+        categoriaLabel: "Tablets",
+        marca: "Samsung",
+        modelo: "Samsung Galaxy Tab A11",
+        descripcion: "8.7 pulgadas / 4 GB / 64 GB",
+        precio_pyg: 1290000,
+        precio_pyg_texto: "Gs. 1.290.000",
+        precio_usd_ref: 175,
+        stock: 8,
+        destacado: false
+      },
+      {
+        id: "tablets-samsung-galaxy-tab-s10-fe",
+        sku: "PEP-TAB-002",
+        categoria: "tablets",
+        categoriaLabel: "Tablets",
+        marca: "Samsung",
+        modelo: "Samsung Galaxy Tab S10 FE",
+        descripcion: "10.9 pulgadas / 8 GB / 128 GB / con S Pen",
+        precio_pyg: 4290000,
+        precio_pyg_texto: "Gs. 4.290.000",
+        precio_usd_ref: 580,
+        stock: 3,
+        destacado: false
+      },
+      {
+        id: "tablets-apple-ipad-11-a16",
+        sku: "PEP-TAB-003",
+        categoria: "tablets",
+        categoriaLabel: "Tablets",
+        marca: "Apple",
+        modelo: "Apple iPad 11 (A16)",
+        descripcion: "11 pulgadas / 128 GB",
+        precio_pyg: 3950000,
+        precio_pyg_texto: "Gs. 3.950.000",
+        precio_usd_ref: 535,
+        stock: 4,
+        destacado: false
+      },
+      {
+        id: "tablets-xiaomi-redmi-pad-se",
+        sku: "PEP-TAB-004",
+        categoria: "tablets",
+        categoriaLabel: "Tablets",
+        marca: "Xiaomi",
+        modelo: "Xiaomi Redmi Pad SE",
+        descripcion: "11 pulgadas / 6 GB / 128 GB",
+        precio_pyg: 1150000,
+        precio_pyg_texto: "Gs. 1.150.000",
+        precio_usd_ref: 155,
+        stock: 9,
+        destacado: true
+      },
+
+      // --- ACCESORIOS MARCA PROPIA (9) ---
+      {
+        id: "accesorios-oso-tecno-cargador-usbc-25w",
+        sku: "PEP-ACC-001",
+        categoria: "accesorios",
+        categoriaLabel: "Accesorios",
+        marca: "Oso Tecno",
+        modelo: "Oso Tecno Cargador USB-C 25W",
+        descripcion: "carga rápida, compatible Samsung / Xiaomi",
+        precio_pyg: 95000,
+        precio_pyg_texto: "Gs. 95.000",
+        precio_usd_ref: 15,
+        stock: 30,
+        destacado: false
+      },
+      {
+        id: "accesorios-oso-tecno-power-bank-20000",
+        sku: "PEP-ACC-002",
+        categoria: "accesorios",
+        categoriaLabel: "Accesorios",
+        marca: "Oso Tecno",
+        modelo: "Oso Tecno Power bank 20.000 mAh",
+        descripcion: "2 salidas USB / 1 USB-C / linterna",
+        precio_pyg: 180000,
+        precio_pyg_texto: "Gs. 180.000",
+        precio_usd_ref: 25,
+        stock: 20,
+        destacado: false
+      },
+      {
+        id: "accesorios-oso-tecno-auriculares-tws-pro",
+        sku: "PEP-ACC-003",
+        categoria: "accesorios",
+        categoriaLabel: "Accesorios",
+        marca: "Oso Tecno",
+        modelo: "Oso Tecno Auriculares TWS Pro",
+        descripcion: "Bluetooth 5.3 / estuche de carga",
+        precio_pyg: 165000,
+        precio_pyg_texto: "Gs. 165.000",
+        precio_usd_ref: 20,
+        stock: 25,
+        destacado: false
+      },
+      {
+        id: "accesorios-oso-tecno-smartwatch-fit-2",
+        sku: "PEP-ACC-004",
+        categoria: "accesorios",
+        categoriaLabel: "Accesorios",
+        marca: "Oso Tecno",
+        modelo: "Oso Tecno Smartwatch Fit 2",
+        descripcion: "pantalla 1.85 pulgadas / llamadas / pulsómetro",
+        precio_pyg: 350000,
+        precio_pyg_texto: "Gs. 350.000",
+        precio_usd_ref: 45,
+        stock: 12,
+        destacado: false
+      },
+      {
+        id: "accesorios-oso-tecno-mouse-inalambrico",
+        sku: "PEP-ACC-005",
+        categoria: "accesorios",
+        categoriaLabel: "Accesorios",
+        marca: "Oso Tecno",
+        modelo: "Oso Tecno Mouse inalámbrico",
+        descripcion: "2.4 GHz / USB / 3 botones",
+        precio_pyg: 85000,
+        precio_pyg_texto: "Gs. 85.000",
+        precio_usd_ref: 10,
+        stock: 40,
+        destacado: false
+      },
+      {
+        id: "accesorios-oso-tecno-mochila-porta-notebook",
+        sku: "PEP-ACC-006",
+        categoria: "accesorios",
+        categoriaLabel: "Accesorios",
+        marca: "Oso Tecno",
+        modelo: "Oso Tecno Mochila porta notebook",
+        descripcion: "hasta 17 pulgadas / impermeable",
+        precio_pyg: 160000,
+        precio_pyg_texto: "Gs. 160.000",
+        precio_usd_ref: 20,
+        stock: 18,
+        destacado: false
+      },
+      {
+        id: "accesorios-oso-tecno-microsd-128gb",
+        sku: "PEP-ACC-007",
+        categoria: "accesorios",
+        categoriaLabel: "Accesorios",
+        marca: "Oso Tecno",
+        modelo: "Oso Tecno MicroSD 128 GB",
+        descripcion: "clase 10 / adaptador incluido",
+        precio_pyg: 90000,
+        precio_pyg_texto: "Gs. 90.000",
+        precio_usd_ref: 10,
+        stock: 35,
+        destacado: false
+      },
+      {
+        id: "accesorios-oso-tecno-cable-usbc-a-usbc",
+        sku: "PEP-ACC-008",
+        categoria: "accesorios",
+        categoriaLabel: "Accesorios",
+        marca: "Oso Tecno",
+        modelo: "Oso Tecno Cable USB-C a USB-C",
+        descripcion: "1 metro / 60W",
+        precio_pyg: 25000,
+        precio_pyg_texto: "Gs. 25.000",
+        precio_usd_ref: 5,
+        stock: 50,
+        destacado: false
+      },
+      {
+        id: "accesorios-oso-tecno-fundas-vidrios",
+        sku: "PEP-ACC-009",
+        categoria: "accesorios",
+        categoriaLabel: "Accesorios",
+        marca: "Oso Tecno",
+        modelo: "Oso Tecno Fundas y vidrios templados",
+        descripcion: "varios modelos, consultar disponibilidad",
+        precio_pyg: 45000,
+        precio_pyg_texto: "Gs. 45.000",
+        precio_usd_ref: 5,
+        stock: 60,
+        destacado: false
+      }
+    ];
+
+    // Estado de la aplicación
+    let currentCategory = 'todos';
+    let searchQuery = '';
+    let consultationList = [];
+
+    // Utilidad para formatear Gs.
+    function formatGuaranies(amount) {
+      return 'Gs. ' + amount.toLocaleString('es-PY');
+    }
+
+    // Ilustración SVG limpia según categoría del producto
+    function getCategoryIllustration(categoria, marca) {
+      if (categoria === 'celulares') {
+        return `
+          <div class="w-16 h-16 rounded-2xl bg-blue-50 text-[#1D4ED8] flex items-center justify-center shadow-inner">
+            <svg class="w-9 h-9" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <rect x="6" y="2" width="12" height="20" rx="2.5" />
+              <line x1="10" y1="5" x2="14" y2="5" stroke-linecap="round" />
+              <circle cx="12" cy="18.5" r="1" fill="currentColor" />
+            </svg>
+          </div>`;
+      }
+      if (categoria === 'notebooks') {
+        return `
+          <div class="w-16 h-16 rounded-2xl bg-indigo-50 text-[#1D4ED8] flex items-center justify-center shadow-inner">
+            <svg class="w-9 h-9" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <rect x="3" y="4" width="18" height="12" rx="2" />
+              <path d="M2 18h20" stroke-linecap="round" />
+            </svg>
+          </div>`;
+      }
+      if (categoria === 'tablets') {
+        return `
+          <div class="w-16 h-16 rounded-2xl bg-amber-50 text-[#D97706] flex items-center justify-center shadow-inner">
+            <svg class="w-9 h-9" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <rect x="4" y="2" width="16" height="20" rx="2" />
+              <circle cx="12" cy="18.5" r="1" fill="currentColor" />
+            </svg>
+          </div>`;
+      }
+      return `
+        <div class="w-16 h-16 rounded-2xl bg-slate-100 text-[#0F172A] flex items-center justify-center shadow-inner">
+          <svg class="w-9 h-9 text-[#1D4ED8]" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+          </svg>
+        </div>`;
+    }
+
+    // Genera el HTML de cada tarjeta de producto
+    function createProductCard(p, isFeaturedSection = false) {
+      const lowStock = p.stock > 0 && p.stock <= 3;
+      const stockBadge = lowStock
+        ? `<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-amber-100 text-[#D97706]">
+             ¡Quedan solo ${p.stock}!
+           </span>`
+        : `<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[11px] font-medium bg-emerald-50 text-emerald-700">
+             Stock: ${p.stock} unid.
+           </span>`;
+
+      const featuredBadge = p.destacado
+        ? `<span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-[#F59E0B] text-[#0F172A]">Destacado</span>`
+        : '';
+
+      const waMessage = encodeURIComponent(`Hola Oso Tecno! Quiero consultar / reservar el producto: ${p.modelo} (SKU: ${p.sku}) - ${p.precio_pyg_texto}`);
+      const waLink = `https://wa.me/595973111333?text=${waMessage}`;
+
+      return `
+        <article class="bg-white rounded-2xl border ${p.destacado && isFeaturedSection ? 'border-blue-200' : 'border-slate-200'} shadow-sm hover:shadow-md hover:border-[#1D4ED8]/50 transition flex flex-col justify-between overflow-hidden group">
+          <div>
+            <!-- Cabecera visual de la tarjeta -->
+            <div class="p-4 pb-3 bg-gradient-to-b from-[#F8FAFC] to-white border-b border-slate-100">
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="text-[11px] font-mono font-semibold text-slate-500 bg-slate-100 px-2 py-0.5 rounded-md">${p.sku}</span>
+                <div class="flex items-center gap-1.5">
+                  ${featuredBadge}
+                </div>
+              </div>
+
+              <div class="flex items-center gap-3.5">
+                ${getCategoryIllustration(p.categoria, p.marca)}
+                <div class="min-w-0">
+                  <span class="text-[11px] font-bold uppercase tracking-wider text-[#1D4ED8]">${p.marca} · ${p.categoriaLabel}</span>
+                  <h3 class="font-heading font-bold text-base text-[#0F172A] leading-snug group-hover:text-[#1D4ED8] transition">
+                    ${p.modelo}
+                  </h3>
+                </div>
+              </div>
+            </div>
+
+            <!-- Especificaciones y Stock -->
+            <div class="p-4 pt-3 space-y-3">
+              <p class="text-xs sm:text-sm text-slate-600 leading-relaxed min-h-[40px]">
+                ${p.descripcion}
+              </p>
+              <div class="flex items-center justify-between">
+                ${stockBadge}
+                <span class="text-[11px] text-slate-400">IVA incluido</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Pie con precios y botones -->
+          <div class="p-4 pt-3 bg-[#F8FAFC] border-t border-slate-100 space-y-3">
+            <div>
+              <p class="font-heading font-extrabold text-xl text-[#0F172A] leading-none">
+                ${p.precio_pyg_texto}
+              </p>
+              <p class="text-xs text-slate-500 mt-1">
+                Ref. USD ${p.precio_usd_ref.toLocaleString('en-US')}
+              </p>
+            </div>
+
+            <div class="flex items-center gap-2">
+              <a
+                href="${waLink}"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="flex-1 inline-flex items-center justify-center gap-1.5 px-3 py-2.5 rounded-xl bg-[#1D4ED8] hover:bg-[#1E40AF] text-white text-xs sm:text-sm font-semibold transition"
+              >
+                <span>Consultar / Reservar</span>
+              </a>
+              <button
+                type="button"
+                onclick="addToConsultation('${p.sku}')"
+                title="Agregar a mi lista de consulta"
+                aria-label="Agregar ${p.modelo} a mi lista de consulta"
+                class="p-2.5 rounded-xl bg-white hover:bg-amber-50 text-[#0F172A] hover:text-[#D97706] border border-slate-200 hover:border-[#F59E0B] transition"
+              >
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4" />
+                </svg>
+              </button>
+            </div>
+          </div>
+        </article>
+      `;
+    }
+
+    // Renderizar Productos Destacados
+    function renderFeatured() {
+      const container = document.getElementById('featured-grid');
+      const destacados = productos.filter(p => p.destacado);
+      container.innerHTML = destacados.map(p => createProductCard(p, true)).join('');
+    }
+
+    // Renderizar Catálogo Filtrado
+    function renderCatalog() {
+      const container = document.getElementById('catalog-grid');
+      const emptyState = document.getElementById('empty-state');
+      const countEl = document.getElementById('results-count');
+
+      const filtered = productos.filter(p => {
+        const matchesCat = currentCategory === 'todos' || p.categoria === currentCategory;
+        const q = searchQuery.trim().toLowerCase();
+        const matchesSearch =
+          !q ||
+          p.modelo.toLowerCase().includes(q) ||
+          p.marca.toLowerCase().includes(q) ||
+          p.sku.toLowerCase().includes(q) ||
+          p.descripcion.toLowerCase().includes(q);
+        return matchesCat && matchesSearch;
+      });
+
+      countEl.textContent = `Mostrando ${filtered.length} de ${productos.length} productos`;
+
+      if (filtered.length === 0) {
+        container.innerHTML = '';
+        emptyState.classList.remove('hidden');
+      } else {
+        emptyState.classList.add('hidden');
+        container.innerHTML = filtered.map(p => createProductCard(p, false)).join('');
+      }
+    }
+
+    // Gestión de Lista de Consulta (Carrito rápido)
+    function showToast(msg) {
+      const toast = document.getElementById('toast-notification');
+      toast.textContent = msg;
+      toast.classList.remove('hidden');
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => {
+        toast.classList.add('hidden');
+      }, 2400);
+    }
+
+    window.addToConsultation = function(sku) {
+      const product = productos.find(p => p.sku === sku);
+      if (!product) return;
+
+      const existing = consultationList.find(item => item.sku === sku);
+      if (existing) {
+        existing.qty += 1;
+      } else {
+        consultationList.push({ ...product, qty: 1 });
+      }
+      updateCartUI();
+      showToast(`Agregado: ${product.modelo}`);
+    };
+
+    window.removeFromConsultation = function(sku) {
+      consultationList = consultationList.filter(item => item.sku !== sku);
+      updateCartUI();
+    };
+
+    function updateCartUI() {
+      const badge = document.getElementById('cart-badge');
+      const container = document.getElementById('cart-items-container');
+      const totalPygEl = document.getElementById('cart-total-pyg');
+      const totalUsdEl = document.getElementById('cart-total-usd');
+      const waBtn = document.getElementById('send-cart-whatsapp');
+
+      const totalItems = consultationList.reduce((acc, item) => acc + item.qty, 0);
+      badge.textContent = totalItems;
+
+      if (consultationList.length === 0) {
+        container.innerHTML = `
+          <div class="text-center py-12 text-slate-500">
+            <p class="font-semibold text-sm text-[#0F172A]">Tu lista está vacía</p>
+            <p class="text-xs mt-1">Pulsá el botón "+" en cualquier tarjeta del catálogo para armar tu consulta.</p>
+          </div>
+        `;
+        totalPygEl.textContent = 'Gs. 0';
+        totalUsdEl.textContent = 'USD 0';
+        waBtn.href = 'https://wa.me/595973111333?text=Hola!%20Quiero%20consultar%20por%20un%20producto';
+        return;
+      }
+
+      let totalPyg = 0;
+      let totalUsd = 0;
+      let lines = ['Hola Oso Tecno! Quiero consultar disponibilidad y reserva de los siguientes productos:'];
+
+      container.innerHTML = consultationList.map(item => {
+        const subPyg = item.precio_pyg * item.qty;
+        const subUsd = item.precio_usd_ref * item.qty;
+        totalPyg += subPyg;
+        totalUsd += subUsd;
+        lines.push(`- (${item.qty}x) ${item.modelo} [${item.sku}] - ${formatGuaranies(subPyg)}`);
+
+        return `
+          <div class="p-3.5 rounded-xl bg-[#F8FAFC] border border-slate-200 flex items-start justify-between gap-3">
+            <div>
+              <span class="text-[10px] font-mono text-slate-500">${item.sku}</span>
+              <p class="font-heading font-bold text-sm text-[#0F172A]">${item.modelo}</p>
+              <p class="text-xs text-slate-600 mt-0.5">Cantidad: <strong>${item.qty}</strong> · ${formatGuaranies(subPyg)}</p>
+            </div>
+            <button type="button" onclick="removeFromConsultation('${item.sku}')" class="text-xs text-red-600 hover:underline font-semibold">
+              Quitar
+            </button>
+          </div>
+        `;
+      }).join('');
+
+      lines.push(`Total estimado: ${formatGuaranies(totalPyg)} (Ref. USD ${totalUsd})`);
+      totalPygEl.textContent = formatGuaranies(totalPyg);
+      totalUsdEl.textContent = `USD ${totalUsd.toLocaleString('en-US')}`;
+      waBtn.href = `https://wa.me/595973111333?text=${encodeURIComponent(lines.join('\n'))}`;
+    }
+
+    // Eventos de interfaz al cargar DOM
+    document.addEventListener('DOMContentLoaded', () => {
+      renderFeatured();
+      renderCatalog();
+      updateCartUI();
+
+      // Pestañas de categorías
+      document.querySelectorAll('.cat-tab').forEach(tab => {
+        tab.addEventListener('click', () => {
+          document.querySelectorAll('.cat-tab').forEach(t => {
+            t.classList.remove('active', 'bg-[#1D4ED8]', 'text-white', 'shadow-sm');
+            t.classList.add('bg-white', 'text-slate-700', 'border', 'border-slate-200');
+          });
+          tab.classList.add('active', 'bg-[#1D4ED8]', 'text-white', 'shadow-sm');
+          tab.classList.remove('bg-white', 'text-slate-700', 'border', 'border-slate-200');
+          currentCategory = tab.dataset.category;
+          renderCatalog();
+        });
+      });
+
+      // Búsqueda en tiempo real
+      const searchInput = document.getElementById('search-input');
+      searchInput.addEventListener('input', (e) => {
+        searchQuery = e.target.value;
+        renderCatalog();
+      });
+
+      // Reset filtros
+      document.getElementById('reset-filters-btn').addEventListener('click', () => {
+        searchQuery = '';
+        searchInput.value = '';
+        currentCategory = 'todos';
+        document.querySelector('.cat-tab[data-category="todos"]').click();
+      });
+
+      // Menú móvil
+      const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      mobileMenuBtn.addEventListener('click', () => {
+        const isOpen = !mobileMenu.classList.contains('hidden');
+        mobileMenu.classList.toggle('hidden');
+        mobileMenuBtn.setAttribute('aria-expanded', String(!isOpen));
+      });
+      document.querySelectorAll('.mobile-nav-link').forEach(link => {
+        link.addEventListener('click', () => {
+          mobileMenu.classList.add('hidden');
+          mobileMenuBtn.setAttribute('aria-expanded', 'false');
+        });
+      });
+
+      // Acordeón FAQ
+      document.querySelectorAll('.faq-trigger').forEach(trigger => {
+        trigger.addEventListener('click', () => {
+          const item = trigger.closest('.faq-item');
+          const content = item.querySelector('.faq-content');
+          const icon = item.querySelector('.faq-icon');
+          const isExpanded = trigger.getAttribute('aria-expanded') === 'true';
+
+          trigger.setAttribute('aria-expanded', String(!isExpanded));
+          content.classList.toggle('hidden');
+          icon.classList.toggle('rotate-180');
+        });
+      });
+
+      // Drawer Lista de Consulta
+      const drawer = document.getElementById('cart-drawer');
+      document.getElementById('open-cart-btn').addEventListener('click', () => drawer.classList.remove('hidden'));
+      document.getElementById('close-cart-btn').addEventListener('click', () => drawer.classList.add('hidden'));
+      document.getElementById('cart-backdrop').addEventListener('click', () => drawer.classList.add('hidden'));
+      document.getElementById('clear-cart-btn').addEventListener('click', () => {
+        consultationList = [];
+        updateCartUI();
+      });
+
+      // Resaltado interactivo de Promociones
+      const promoCards = document.querySelectorAll('.promo-card');
+      const promoDots = document.querySelectorAll('.promo-dot');
+      let activePromo = 0;
+
+      function highlightPromo(idx) {
+        activePromo = idx;
+        promoCards.forEach((card, i) => {
+          if (i === idx) {
+            card.classList.add('ring-2', 'ring-[#F59E0B]', 'scale-[1.02]');
+          } else {
+            card.classList.remove('ring-2', 'ring-[#F59E0B]', 'scale-[1.02]');
+          }
+        });
+        promoDots.forEach((dot, i) => {
+          if (i === idx) {
+            dot.classList.remove('w-2', 'bg-white/40');
+            dot.classList.add('w-6', 'bg-[#F59E0B]');
+          } else {
+            dot.classList.remove('w-6', 'bg-[#F59E0B]');
+            dot.classList.add('w-2', 'bg-white/40');
+          }
+        });
+      }
+
+      promoDots.forEach(dot => {
+        dot.addEventListener('click', () => highlightPromo(Number(dot.dataset.slide)));
+      });
+      highlightPromo(0);
+      setInterval(() => {
+        highlightPromo((activePromo + 1) % promoCards.length);
+      }, 4500);
+    });
+  </script>
+</body>
+</html>
